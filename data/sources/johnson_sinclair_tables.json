@@ -1,0 +1,394 @@
+{
+ "source_url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1836446/full",
+ "doi": "10.3389/fgene.2026.1836446",
+ "n_rows": 43,
+ "rows": [
+  {
+   "table": 0,
+   "Intervention": "Emtricitabine-tenofovir-alafenamide",
+   "Duration": "12 weeks",
+   "Next-generation clocks tested": "AdaptAge: \u2193DamAge: XDNAm PhenoAge: \u2193DunedinPACE: \u2193GrimAge: XGrimAge2: XOMICmAge: XPC DNAm PhenoAge: XPC GrimAge: XSystems Age: \u2193",
+   "Subject number": "36",
+   "Subject status": "Healthy without HIV",
+   "References": "Anderson et al. (2026)"
+  },
+  {
+   "table": 0,
+   "Intervention": "FTC-tenofovir-disoproxil fumarate",
+   "Duration": "12 weeks",
+   "Next-generation clocks tested": "AdaptAge: XDamAge: XDNAm PhenoAge: XDunedinPACE: XGrimAge: XGrimAge2: XOMICmAge: \u2191PC DNAm PhenoAge: XPC GrimAge: XSystems Age: X",
+   "Subject number": "43",
+   "Subject status": "Healthy without HIV",
+   "References": "Anderson et al. (2026)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Pitavastatin",
+   "Duration": "Two years",
+   "Next-generation clocks tested": "DunedinPACE: \u2193PC GrimAge: X",
+   "Subject number": "99",
+   "Subject status": "HIV",
+   "References": "Corley et al. (2026)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Decitabine",
+   "Duration": "Five days",
+   "Next-generation clocks tested": "AdaptAge: \u2193DamAge: \u2191",
+   "Subject number": "28",
+   "Subject status": "Acute myeloid leukemia",
+   "References": "Yan et al. (2026)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Semaglutide",
+   "Duration": "32 weeks",
+   "Next-generation clocks tested": "AdaptAge: XCausAge: XDamAge: XDNAm PhenoAge: \u2193DunedinPACE: \u2193FitAge: XOMICmAge: \u2193PC DNAm PhenoAge: \u2193PC GrimAge: \u2193Systems Age: \u2193",
+   "Subject number": "84",
+   "Subject status": "HIV-associated lipohypertrophy",
+   "References": "Corley et al. (2025)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Ketamine infusions*",
+   "Duration": "Two-three weeks",
+   "Next-generation clocks tested": "DNAm PhenoAge: XDunedinPACE: XGrimAge2: XOMICmAge: \u2193PC DNAm PhenoAge: XPC GrimAge: XSystems Age: X",
+   "Subject number": "20",
+   "Subject status": "Major depressive disorder or post-traumatic stress disorder",
+   "References": "Dawson et al. (2025)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Bezisterim",
+   "Duration": "30 weeks",
+   "Next-generation clocks tested": "DNAm PhenoAge: XGrimAge: XInflammAge: \u2193",
+   "Subject number": "33",
+   "Subject status": "Mild-to-moderate probable Alzheimer\u2019s disease",
+   "References": "Reading et al. (2025)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Metformin",
+   "Duration": "24 weeks",
+   "Next-generation clocks tested": "DunedinPACE: XPC DNAm PhenoAge: \u2193PC GrimAge: \u2193",
+   "Subject number": "11",
+   "Subject status": "Virologically suppressed HIV with normal glucose",
+   "References": "Corley et al. (2024)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Antiretroviral therapy",
+   "Duration": "96 weeks",
+   "Next-generation clocks tested": "DNAm PhenoAge: \u2193GrimAge: \u2193",
+   "Subject number": "168",
+   "Subject status": "HIV",
+   "References": "Esteban-Cantos et al. (2021)"
+  },
+  {
+   "table": 0,
+   "Intervention": "Growth hormone, dehydroepiandrosterone, and metformin",
+   "Duration": "One year",
+   "Next-generation clocks tested": "DNAm PhenoAge: \u2193GrimAge: \u2193",
+   "Subject number": "9",
+   "Subject status": "Healthy",
+   "References": "Fahy et al. (2019)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Multivitamin-multimineral supplement and/or cocoa extract*",
+   "Duration": "Two years",
+   "Next-generation clocks tested": "DunedinPACE: XPC DNAm PhenoAge: \u2193PC GrimAge: \u2193",
+   "Subject number": "958",
+   "Subject status": "Healthy",
+   "References": "Li et al. (2026)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Supervised exercise and nutritional supplementation",
+   "Duration": "Six months",
+   "Next-generation clocks tested": "DNAm PhenoAge: \u2193FitAge: XGrimAge2: X",
+   "Subject number": "24",
+   "Subject status": "Frail",
+   "References": "Olaso-Gonzalez et al. (2026)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Cycling-based endurance exercise",
+   "Duration": "Six months",
+   "Next-generation clocks tested": "PC GrimAge: \u2193",
+   "Subject number": "33",
+   "Subject status": "Healthy",
+   "References": "Van Damme et al. (2026)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Vitamin D and/or omega-3 fatty acids and/or an at-home exercise program**",
+   "Duration": "Over 3 years",
+   "Next-generation clocks tested": "DunedinPACE: \u2193FitAge: XGrimAge2: \u2193PC DNAm PhenoAge: \u2193PC GrimAge: X",
+   "Subject number": "777",
+   "Subject status": "Healthy",
+   "References": "Bischoff-Ferrari et al. (2025)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Supplementation in combination with encouragement to walk and practice mindfulness***",
+   "Duration": "One year",
+   "Next-generation clocks tested": "AdaptAge: XCausAge: XDamAge: XDunedinPACE: \u2191FitAge: XOMICmAge: XPC DNAm PhenoAge: XPC GrimAge: X",
+   "Subject number": "40",
+   "Subject status": "Healthy",
+   "References": "Carreras-Gallo et al. (2025)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Protein-energy supplement",
+   "Duration": "1,000 days (from conception until age two)",
+   "Next-generation clocks tested": "DNAm PhenoAge: \u2193DunedinPACE: \u2193GrimAge: \u2193",
+   "Subject number": "1095",
+   "Subject status": "Young child (during the time of intervention)",
+   "References": "Chapnick et al. (2025)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Vitamin D and/or omega-3 fatty acids****",
+   "Duration": "Two years",
+   "Next-generation clocks tested": "DNAm PhenoAge: \u2193DunedinPACE: XGrimAge: \u2193GrimAge2: X",
+   "Subject number": "45",
+   "Subject status": "Mild cognitive impairment",
+   "References": "Minami et al. (2025)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Omega-3 fatty acids",
+   "Duration": "Six weeks",
+   "Next-generation clocks tested": "AdaptAge: \u2191CausAge: XDamAge: \u2193DNAm PhenoAge: XDunedinPACE: XGrimAge: X",
+   "Subject number": "69",
+   "Subject status": "Overweight",
+   "References": "Ying et al. (2024)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Caloric restriction",
+   "Duration": "Two years",
+   "Next-generation clocks tested": "DNAm PhenoAge: XDunedinPACE: \u2193GrimAge: XPC DNAm PhenoAge: XPC GrimAge: X",
+   "Subject number": "185",
+   "Subject status": "Non-obese",
+   "References": "Waziry et al. (2023)"
+  },
+  {
+   "table": 1,
+   "Intervention": "Plant-rich diet and/or increased physical activity*****",
+   "Duration": "24 months",
+   "Next-generation clocks tested": "GrimAge: \u2193",
+   "Subject number": "219",
+   "Subject status": "Healthy",
+   "References": "Fiorito et al. (2021)"
+  },
+  {
+   "table": 2,
+   "Intervention": "Multiple rounds of plasmaphereses",
+   "Duration": "18 weeks",
+   "Next-generation clocks tested": "DNAm PhenoAge: XDunedinPACE: \u2191GrimAge: \u2191GrimAge2: \u2191PC DNAm PhenoAge: XPC GrimAge: X",
+   "Subject number": "34",
+   "Subject status": "Healthy",
+   "References": "Borsky et al. (2025)"
+  },
+  {
+   "table": 2,
+   "Intervention": "Internet-based training program for parent-child interaction",
+   "Duration": "20 weeks",
+   "Next-generation clocks tested": "DunedinPACE: \u2193",
+   "Subject number": "71",
+   "Subject status": "Developmental delay",
+   "References": "Merrill et al. (2024)"
+  },
+  {
+   "table": 2,
+   "Intervention": "Kidney transplantation or dialysis*",
+   "Duration": "One year",
+   "Next-generation clocks tested": "DNAm PhenoAge: \u2193",
+   "Subject number": "47",
+   "Subject status": "Chronic kidney disease",
+   "References": "Neytchev et al. (2024)"
+  },
+  {
+   "table": 2,
+   "Intervention": "Umbilical cord plasma concentrate",
+   "Duration": "10 weeks",
+   "Next-generation clocks tested": "AdaptAge: XCausAge: XDamAge: \u2193DNAm PhenoAge: XDunedinPACE: XGrimAge: \u2193",
+   "Subject number": "18",
+   "Subject status": "Normal health",
+   "References": "Ying et al. (2024)"
+  },
+  {
+   "table": 2,
+   "Intervention": "Umbilical cord plasma concentrate",
+   "Duration": "10 weeks",
+   "Next-generation clocks tested": "DNAm PhenoAge: XGrimAge: \u2193",
+   "Subject number": "18",
+   "Subject status": "Normal health",
+   "References": "Clement et al. (2022)"
+  },
+  {
+   "table": 3,
+   "Intervention": "S-adenosylmethionine and trauma-focused therapy",
+   "Duration": "12 weeks",
+   "Next-generation clock(s) tested": "DunedinPACE: XPC GrimAge: XPC DNAm PhenoAge: X",
+   "Subject #": "28",
+   "Subject number": "Trauma-related depression",
+   "References": "Alkema et al. (2026)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Metformin",
+   "Duration": "96 weeks",
+   "Next-generation clock(s) tested": "DNAm Phenoage: XDunedinPACE: XGrimAge2: XPC GrimAge: XPC DNAm PhenoAge: X",
+   "Subject #": "35",
+   "Subject number": "Non-diabetic with HIV",
+   "References": "Marcelo-Calvo et al. (2026)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Greens-based supplement",
+   "Duration": "30 days",
+   "Next-generation clock(s) tested": "AdaptAge: XDamAge: XPC GrimAge: X",
+   "Subject #": "19",
+   "Subject number": "BMI >30 kg/m2",
+   "References": "Robinson et al. (2026)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Rapamycin and home-based exercise",
+   "Duration": "13 weeks",
+   "Next-generation clock(s) tested": "DunedinPACE: XOMICmAge: XPC GrimAge: XSystems Age: X",
+   "Subject #": "33",
+   "Subject number": "Sedentary",
+   "References": "Stanfield et al. (2026)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Diet-based weight loss comparing low-fat and low-carbohydrate diets",
+   "Duration": "12 months",
+   "Next-generation clock(s) tested": "DunedinPACE: XPC DNAm PhenoAge: XPC GrimAge: X",
+   "Subject #": "112",
+   "Subject number": "Obese",
+   "References": "Kou et al. (2025)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Antiretroviral therapy alone or a combination with candidate anti-HIV reservoir strategies",
+   "Duration": "48 weeks",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: XGrimAge: X",
+   "Subject #": "26",
+   "Subject number": "HIV with chronic disease",
+   "References": "Ndhlovu et al. (2025)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Relationship education program",
+   "Duration": "Six weeks",
+   "Next-generation clock(s) tested": "GrimAge: X",
+   "Subject #": "383",
+   "Subject number": "Individuals in a relationship",
+   "References": "Weber et al. (2025)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Dasatinib and quercetin or dasatinib, quercetin, and fisetin",
+   "Duration": "Six months",
+   "Next-generation clock(s) tested": "DunedinPACE: XPC DNAm PhenoAge: XPC GrimAge: X",
+   "Subject #": "19",
+   "Subject number": "Healthy",
+   "References": "Lee et al. (2024)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Multi-component supplement*",
+   "Duration": "12 weeks",
+   "Next-generation clock(s) tested": "InflammAge: X",
+   "Subject #": "80",
+   "Subject number": "Healthy",
+   "References": "McGee et al. (2024)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Folic acid",
+   "Duration": "Eight weeks",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: XDunedinPACE: XGrimAge: XGrimAge2: X",
+   "Subject #": "16",
+   "Subject number": "Healthy",
+   "References": "Michels and Binder (2024)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Nicotinamide riboside",
+   "Duration": "10 weeks",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: XGrimAge: X",
+   "Subject #": "20",
+   "Subject number": "Mild cognitive impairment",
+   "References": "Orr et al. (2024)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Polyphenol concentrate supplement**",
+   "Duration": "90 days",
+   "Next-generation clock(s) tested": "DunedinPACE: XOMICmAge: XPC DNAm PhenoAge: XPC GrimAge: X",
+   "Subject #": "40",
+   "Subject number": "Healthy",
+   "References": "Perlmutter et al. (2024)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Sertraline and enhanced medication management, prolonged exposure therapy and placebo, or sertraline and prolonged exposure therapy",
+   "Duration": "24 weeks",
+   "Next-generation clock(s) tested": "GrimAge: X",
+   "Subject #": "109",
+   "Subject number": "Post-traumatic stress disorder",
+   "References": "Katrinli et al. (2023)"
+  },
+  {
+   "table": 3,
+   "Intervention": "An exercise program over two rounds of chemotherapy",
+   "Duration": "8\u201312 weeks",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: XDunedinPACE: XGrimAge: X",
+   "Subject #": "20",
+   "Subject number": "Myeloid malignancies",
+   "References": "Loh et al. (2023)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Healthy dietary guidelines, Mediterranean diet, or the Green-MED diet",
+   "Duration": "18 months",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: XDunedinPACE: XPC GrimAge: X",
+   "Subject #": "256",
+   "Subject number": "Abdominal obesity or dyslipidemia",
+   "References": "Yaskolka Meir et al. (2023)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Substance-use prevention program",
+   "Duration": "Six weeks",
+   "Next-generation clock(s) tested": "GrimAge: X",
+   "Subject #": "216",
+   "Subject number": "Rural youth",
+   "References": "Lei et al. (2022)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Metformin and/or weight loss",
+   "Duration": "Six months",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: XGrimAge: X",
+   "Subject #": "192",
+   "Subject number": "Overweight/obese breast cancer survivors",
+   "References": "Nwanaji-Enwerem et al. (2021)"
+  },
+  {
+   "table": 3,
+   "Intervention": "Dietary counseling combined with resistance/aerobic exercise",
+   "Duration": "12 weeks",
+   "Next-generation clock(s) tested": "DNAm PhenoAge: X",
+   "Subject #": "16",
+   "Subject number": "Obesity",
+   "References": "Petersen et al. (2021)"
+  }
+ ]
+}
