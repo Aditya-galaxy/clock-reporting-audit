@@ -1,0 +1,59 @@
+{
+  "primary": {
+    "method": "logit with study-clustered robust SEs (declared fallback)",
+    "n_rows": 171,
+    "n_studies": 40,
+    "odds_ratio": 21.558979372913328,
+    "ci": [
+      9.251792619320542,
+      50.23778749980637
+    ],
+    "pval": 1.1236467562817304e-12
+  },
+  "sensitivity_main_text": {
+    "method": "logit with study-clustered robust SEs (declared fallback)",
+    "n_rows": 171,
+    "n_studies": 40,
+    "odds_ratio": 15.192066001297771,
+    "ci": [
+      1.9306694493132115,
+      119.543440991356
+    ],
+    "pval": 0.00973783971596996
+  },
+  "sensitivity_rct_only": {
+    "method": "logit with study-clustered robust SEs (declared fallback)",
+    "n_rows": 110,
+    "n_studies": 25,
+    "odds_ratio": 19.436065671758353,
+    "ci": [
+      7.489946175225186,
+      50.435696059664416
+    ],
+    "pval": 1.0697750211627863e-09
+  },
+  "secondary": {
+    "measured_to_reported": {
+      "median_clocks_measured": 4.0,
+      "median_fraction_reaching_abstract": 0.3333333333333333,
+      "studies_reporting_all_measured": 1,
+      "n_studies": 40
+    },
+    "one_significant_of_three_or_more": {
+      "n_studies": 14,
+      "of_studies_measuring_three_or_more": 40
+    },
+    "effect_size_by_location": {
+      "abstract": {
+        "n": 63,
+        "median": -0.07741978238913315,
+        "median_abs": 0.0963693977630254
+      },
+      "supplement_only": {
+        "n": 35,
+        "median": -0.029163243041475214,
+        "median_abs": 0.05855288241233367
+      }
+    }
+  }
+}
