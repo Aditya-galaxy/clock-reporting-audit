@@ -43,13 +43,48 @@ METHODS = re.compile(
     r"outcomes?\s+(?:were|included)|included?\s+the\s+following)\b", re.IGNORECASE)
 
 
-def classify(clock, title, abstract):
+def resolve_alias(clock, measured_in_study):
+    """Which name a study's abstract would plausibly use for this tabulated clock.
+
+    The source review labels some clocks by their principal-component variant where the paper's
+    own abstract uses the base name. Two cases in this corpus, both verifiable:
+
+      Van Damme et al. (2026): the review tabulates "PC GrimAge"; the paper's abstract is about
+      "the GrimAge clock" throughout and reports "highly reproducible GrimAge estimates
+      (<2 months measurement error)", which is the property PC clocks were built for.
+
+      Bischoff-Ferrari et al. (2025): the review tabulates "PC DNAm PhenoAge: down, GrimAge2:
+      down, DunedinPACE: down, PC GrimAge: X"; the abstract reports "Omega-3 alone slowed the
+      DNAm clocks PhenoAge, GrimAge2 and DunedinPACE". The significance pattern matches
+      one-to-one, so the review's PC labels and the abstract's base labels are the same clocks.
+
+    The rule, applied uniformly rather than to those two studies by name: a PC-variant row may
+    also be matched by its base name ONLY when that study has no separate row for the base
+    clock. Where the review lists both, they are different measurements and must stay distinct,
+    which is coding rule 4 in the codebook.
+
+    Left as pending_fulltext, these rows were false negatives. Two of the three are significant,
+    so the error ran against the audit's hypothesis and the published odds ratio was too low.
+    """
+    if not clock.startswith("PC"):
+        return [clock]
+    base = clock[2:]
+    if base in measured_in_study:
+        return [clock]          # the review lists both; keep them separate
+    return [clock, base]        # only the PC variant is tabulated; the abstract's base name is it
+
+
+def classify(clock, title, abstract, measured_in_study=frozenset()):
     """Return (prominence, in_result_sentence, evidence) for one clock in one paper."""
-    if CA.find(title).get(clock):
+    names = resolve_alias(clock, measured_in_study)
+    t_hits = CA.find(title)
+    if any(t_hits.get(n) for n in names):
         return "title", True, "title"
-    hits = CA.find(abstract).get(clock)
+    a_all = CA.find(abstract)
+    hits = [n for n in names if a_all.get(n)]
     if not hits:
         return "pending_fulltext", False, ""
+    clock = hits[0]
     best = (False, False, "")
     for sent in CA.sentences(abstract):
         if not CA.find(sent).get(clock):
@@ -77,6 +112,10 @@ def main():
         recs = json.load(fh)["records"]
     df = pd.read_csv(args.corpus).fillna({"study_doi": ""})
 
+    # Which clocks the review tabulates for each study, so a PC row knows whether its base
+    # clock is separately listed.
+    measured = df.groupby("study_doi").clock.apply(frozenset).to_dict()
+
     prom, insent, evid, pmid_col, jrn = [], [], [], [], []
     for _, r in df.iterrows():
         rec = recs.get(r.study_doi)
@@ -87,7 +126,8 @@ def main():
             pmid_col.append("")
             jrn.append("")
             continue
-        p, s, e = classify(r.clock, rec["title"], rec["abstract"])
+        p, s, e = classify(r.clock, rec["title"], rec["abstract"],
+                           measured.get(r.study_doi, frozenset()))
         prom.append(p)
         insent.append(s)
         evid.append(e)

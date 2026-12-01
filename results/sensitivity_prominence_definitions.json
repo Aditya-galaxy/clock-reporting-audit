@@ -2,36 +2,36 @@
   "A_pre_specified_title_or_abstract": {
     "n_discordant_arms": 17,
     "n_rows": 93,
-    "observed": 24.0,
-    "expected": 14.128571428571428,
-    "z": 4.810780798739047,
-    "mantel_haenszel_or": 27.92207792207792,
+    "observed": 25.0,
+    "expected": 15.328571428571427,
+    "z": 4.781948536265457,
+    "mantel_haenszel_or": 27.376623376623375,
     "n_finite_bootstrap": 3524,
     "n_bootstrap": 4000,
     "bootstrap_ci": [
-      8.630264550264553,
-      78.39142857142856
+      8.397548802129547,
+      77.19142857142855
     ],
     "status": "ok",
     "definition": "named in title or abstract",
-    "n_rows_prominent_in_corpus": 67
+    "n_rows_prominent_in_corpus": 70
   },
   "B_result_stating_sentence": {
     "n_discordant_arms": 17,
     "n_rows": 93,
-    "observed": 24.0,
-    "expected": 13.461904761904762,
-    "z": 5.005288765758562,
-    "mantel_haenszel_or": 29.740259740259745,
+    "observed": 25.0,
+    "expected": 14.061904761904762,
+    "z": 5.195277132827572,
+    "mantel_haenszel_or": 30.83116883116883,
     "n_finite_bootstrap": 3524,
     "n_bootstrap": 4000,
     "bootstrap_ci": [
-      9.390199474438605,
-      80.85285714285712
+      9.616407867494825,
+      84.23999999999994
     ],
     "status": "ok",
     "definition": "named in a result-stating sentence of the abstract",
-    "n_rows_prominent_in_corpus": 59
+    "n_rows_prominent_in_corpus": 61
   },
   "C_title_only": {
     "n_discordant_arms": 17,

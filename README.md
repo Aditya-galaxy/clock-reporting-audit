@@ -70,9 +70,13 @@ them.
 ## Findings so far
 
 The pre-registered primary analysis is complete for the title and abstract tier:
-a clock result reaches a paper's title or abstract 72% of the time when significant and
-31% of the time when null (OR 5.17 [2.41, 11.13], p = 2.6e-5). Conditioning on the arm, which
-removes every between-paper difference, the effect holds (permutation p = 1e-5). Full write-up,
-including what would overturn it, in [results/FINDINGS.md](results/FINDINGS.md).
+a clock result reaches a paper's title or abstract 77% of the time when significant and
+32% of the time when null (OR 6.35 [2.76, 14.63], p = 1.4e-5). Conditioning on the arm, which
+removes every between-paper difference, the effect holds (exact permutation p = 1.5e-6). Full
+write-up, including what would overturn it, in [results/FINDINGS.md](results/FINDINGS.md).
 
 The finer prominence tiers still need the full papers.
+
+`scripts/verify_all.py` recomputes every headline number independently of the code that
+produced it: the odds ratio from the raw cells and by a hand-rolled logit, the within-arm
+expectation from the hypergeometric mean, and the permutation p by full enumeration.

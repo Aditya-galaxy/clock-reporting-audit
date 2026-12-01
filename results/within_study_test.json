@@ -2,10 +2,10 @@
   "n_arms_total": 43,
   "n_arms_discordant": 17,
   "n_rows_contributing": 93,
-  "observed": 24.0,
-  "expected": 14.128571428571428,
-  "z": 4.810780798739047,
-  "mantel_haenszel_or": 27.92207792207792,
+  "observed": 25.0,
+  "expected": 15.328571428571427,
+  "z": 4.781948536265457,
+  "mantel_haenszel_or": 27.376623376623375,
   "permutation_p_one_sided": 9.999950000249999e-06,
   "n_permutations": 200000,
   "per_arm": [
@@ -29,9 +29,9 @@
       "arm": "Bischoff-Ferrari et al. (2025) [arm 1]",
       "n_clocks": 5,
       "n_sig": 3,
-      "n_prominent": 2,
-      "sig_and_prominent": 2,
-      "null_and_prominent": 0
+      "n_prominent": 4,
+      "sig_and_prominent": 3,
+      "null_and_prominent": 1
     },
     {
       "arm": "Borsky et al. (2025) [arm 1]",
