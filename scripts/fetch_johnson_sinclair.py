@@ -38,7 +38,7 @@ def fetch(url):
             sys.exit(f"urllib failed ({reason}) and curl is not installed")
         done = subprocess.run(
             ["curl", "-sL", "--max-time", "90", "-A", UA, url],
-            capture_output=True)
+            capture_output=True, check=False)
         if done.returncode != 0 or not done.stdout:
             sys.exit(f"urllib failed ({reason}) and curl exited {done.returncode}")
         return done.stdout.decode("utf-8", "replace"), f"curl (urllib failed: {reason})"
@@ -46,13 +46,13 @@ def fetch(url):
 
 def cells(row):
     return [html.unescape(re.sub(r"<[^>]+>", "", c)).replace("\xa0", " ").strip()
-            for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
+            for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.DOTALL)]
 
 
 def parse(page):
     out = []
-    for ti, table in enumerate(re.findall(r"<table.*?</table>", page, re.S)):
-        rows = re.findall(r"<tr[^>]*>(.*?)</tr>", table, re.S)
+    for ti, table in enumerate(re.findall(r"<table.*?</table>", page, re.DOTALL)):
+        rows = re.findall(r"<tr[^>]*>(.*?)</tr>", table, re.DOTALL)
         if not rows:
             continue
         header = cells(rows[0])

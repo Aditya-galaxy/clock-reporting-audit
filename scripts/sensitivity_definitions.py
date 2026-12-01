@@ -25,7 +25,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, "scripts")
-from within_study_test import conditional_or, discordant, statistic  # noqa: E402
+from within_study_test import conditional_or, discordant, statistic
 
 MIN_FINITE = 500  # below this the bootstrap interval is not reported
 
@@ -35,7 +35,7 @@ def run(df, prominent, n_boot, seed):
     d["prominent"] = prominent.astype(int)
     sub = discordant(d)
     out = {"n_discordant_arms": int(sub.arm_key.nunique()) if len(sub) else 0,
-           "n_rows": int(len(sub))}
+           "n_rows": len(sub)}
     if sub.arm_key.nunique() < 5:
         out["status"] = ("undefined: fewer than five discordant arms, so there is nothing to "
                          "condition on")

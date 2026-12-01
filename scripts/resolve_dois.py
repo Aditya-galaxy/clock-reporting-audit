@@ -23,7 +23,7 @@ URL = ("https://www.frontiersin.org/journals/genetics/articles/"
        "10.3389/fgene.2026.1836446/full")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
-DOI_RE = re.compile(r"\b(10\.\d{4,9}/[^\s\"'<>,;]+)", re.I)
+DOI_RE = re.compile(r"\b(10\.\d{4,9}/[^\s\"'<>,;]+)", re.IGNORECASE)
 
 
 def fetch(url):
@@ -36,7 +36,7 @@ def fetch(url):
         if shutil.which("curl") is None:
             sys.exit(f"urllib failed ({reason}) and curl is not installed")
         done = subprocess.run(["curl", "-sL", "--max-time", "90", "-A", UA, url],
-                              capture_output=True)
+                              capture_output=True, check=False)
         if done.returncode != 0 or not done.stdout:
             sys.exit(f"urllib failed ({reason}) and curl exited {done.returncode}")
         return done.stdout.decode("utf-8", "replace"), f"curl (urllib failed: {reason})"
@@ -50,9 +50,9 @@ def references(page):
     """Return (plain text, doi or None) for every reference-shaped block on the page."""
     out = []
     # Frontiers marks each reference with its own anchor; fall back to list items.
-    blocks = re.findall(r'<div[^>]*class="[^"]*References?[^"]*"[^>]*>(.*?)</div>', page, re.S)
+    blocks = re.findall(r'<div[^>]*class="[^"]*References?[^"]*"[^>]*>(.*?)</div>', page, re.DOTALL)
     if not blocks:
-        blocks = re.findall(r"<li[^>]*>(.*?)</li>", page, re.S)
+        blocks = re.findall(r"<li[^>]*>(.*?)</li>", page, re.DOTALL)
     for b in blocks:
         t = re.sub(r"\s+", " ", text(b)).strip()
         if len(t) < 40:

@@ -20,8 +20,8 @@ def kappa(a, b):
     """Cohen's kappa for two equal-length label sequences."""
     labels = sorted(set(a) | set(b))
     n = len(a)
-    po = sum(x == y for x, y in zip(a, b)) / n
-    pe = sum((list(a).count(l) / n) * (list(b).count(l) / n) for l in labels)
+    po = sum(x == y for x, y in zip(a, b, strict=True)) / n
+    pe = sum((list(a).count(lab) / n) * (list(b).count(lab) / n) for lab in labels)
     return po, pe, 1.0 if pe == 1 else (po - pe) / (1 - pe)
 
 
@@ -39,7 +39,7 @@ def main():
     g = m.groupby(["study_ref", "clock"])[cols].nunique()
     if (g > 1).any().any():
         sys.exit("arms of one study disagree on prominence; the coder read different text")
-    flat = m.drop_duplicates(["study_ref", "clock"])[["study_ref", "clock"] + cols]
+    flat = m.drop_duplicates(["study_ref", "clock"])[["study_ref", "clock", *cols]]
     j = h.merge(flat, on=["study_ref", "clock"], how="left", validate="one_to_one")
     if j.prominence.isna().any():
         sys.exit(f"{j.prominence.isna().sum()} hand-coded rows not found in the machine output")
@@ -51,7 +51,7 @@ def main():
         hv = j[hcol].astype(str).tolist()
         mv = j[mcol].astype(str).tolist()
         po, pe, k = kappa(hv, mv)
-        agree = sum(x == y for x, y in zip(hv, mv))
+        agree = sum(x == y for x, y in zip(hv, mv, strict=True))
         print(f"{field:16s} agreement {agree}/{len(j)} ({100*po:.0f}%)  "
               f"chance {100*pe:.0f}%  kappa {k:.3f}")
         for _, r in j[j[hcol].astype(str) != j[mcol].astype(str)].iterrows():

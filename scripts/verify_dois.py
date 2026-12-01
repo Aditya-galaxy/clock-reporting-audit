@@ -30,12 +30,12 @@ def get(url):
     try:
         with urllib.request.urlopen(req, timeout=60) as fh:
             return json.loads(fh.read().decode("utf-8", "replace"))
-    except (urllib.error.URLError, ssl.SSLError) as exc:
+    except (urllib.error.URLError, ssl.SSLError):
         if shutil.which("curl") is None:
             return None
         done = subprocess.run(["curl", "-sL", "--max-time", "60", "-A", UA,
                                "-H", "Accept: application/json", url],
-                              capture_output=True)
+                              capture_output=True, check=False)
         if done.returncode != 0 or not done.stdout:
             return None
         try:

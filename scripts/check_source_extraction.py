@@ -18,14 +18,15 @@ import sys
 import pandas as pd
 
 sys.path.insert(0, "scripts")
-import clock_aliases as CA  # noqa: E402
+import clock_aliases as CA
 
 DOWN = re.compile(r"\b(?:decreas\w+|reduc\w+|slow\w+|lower\w*|younger|declin\w+|deceler\w+|"
-                  r"improv\w+|attenuat\w+|revers\w+|-\d)", re.I)
-UP = re.compile(r"\b(?:increas\w+|accelerat\w+|higher|older|rose|elevat\w+)", re.I)
+                  r"improv\w+|attenuat\w+|revers\w+|-\d)", re.IGNORECASE)
+UP = re.compile(r"\b(?:increas\w+|accelerat\w+|higher|older|rose|elevat\w+)", re.IGNORECASE)
 NULL = re.compile(r"\bno\s+(?:significant|notable|detectable)?\s*"
                   r"(?:difference|change|effect|association)\w*|not\s+significant|"
-                  r"non-?significant|unchanged|remained\s+(?:stable|unchanged)|were\s+stable", re.I)
+                  r"non-?significant|unchanged|remained\s+(?:stable|unchanged)|"
+                  r"were\s+stable", re.IGNORECASE)
 PVAL = re.compile(r"[pP]\s*[=<>]\s*0?\.(\d+)")
 
 
@@ -53,7 +54,8 @@ def main():
     ap.add_argument("--out", default="results/source_extraction_check.json")
     args = ap.parse_args()
 
-    recs = json.load(open(args.abstracts))["records"]
+    with open(args.abstracts) as fh:
+        recs = json.load(fh)["records"]
     df = pd.read_csv(args.corpus).fillna({"study_doi": ""})
     # Multi-arm studies are excluded. One abstract covers every arm, and a sentence cannot be
     # attributed to an arm by pattern alone. Anderson et al. (2026) is the example: its abstract

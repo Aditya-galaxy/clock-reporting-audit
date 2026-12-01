@@ -16,7 +16,6 @@ import re
 import shutil
 import ssl
 import subprocess
-import time
 import urllib.request
 
 import pandas as pd
@@ -40,7 +39,7 @@ def get(url):
         if shutil.which("curl") is None:
             return ""
         done = subprocess.run(["curl", "-sL", "--max-time", "60", "-A", UA, url],
-                              capture_output=True)
+                              capture_output=True, check=False)
         return done.stdout.decode("utf-8", "replace") if done.returncode == 0 else ""
 
 
@@ -55,14 +54,14 @@ def main():
     pmids = sorted({str(int(p)) for p in df.pmid if str(p) not in ("0", "nan", "")})
     # efetch takes a comma-separated id list, so one request covers the corpus.
     xml = get(f"{EUTILS}/efetch.fcgi?db=pubmed&retmode=xml&tool={TOOL}&id={','.join(pmids)}")
-    arts = re.findall(r"<PubmedArticle>.*?</PubmedArticle>", xml, re.S)
+    arts = re.findall(r"<PubmedArticle>.*?</PubmedArticle>", xml, re.DOTALL)
     print(f"{len(arts)} records returned for {len(pmids)} PMIDs")
 
     types, trail = {}, []
     for a in arts:
         pm = re.search(r"<PMID[^>]*>(\d+)</PMID>", a)
         tl = [re.sub(r"\s+", " ", t).strip()
-              for t in re.findall(r"<PublicationType[^>]*>(.*?)</PublicationType>", a, re.S)]
+              for t in re.findall(r"<PublicationType[^>]*>(.*?)</PublicationType>", a, re.DOTALL)]
         if not pm:
             continue
         types[pm.group(1)] = tl

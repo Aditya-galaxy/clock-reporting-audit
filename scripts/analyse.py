@@ -10,7 +10,6 @@ seeing a result, which is the only reason the odds ratio means anything.
 import argparse
 import json
 import os
-import sys
 
 import numpy as np
 import pandas as pd
@@ -47,7 +46,7 @@ def primary(df, outcome="prominent"):
             disp=0, cov_type="cluster", cov_kwds={"groups": df.study_doi})
         method = "logit with study-clustered robust SEs (declared fallback)"
     ci = fit.conf_int().loc["sig"]
-    return {"method": method, "n_rows": int(len(df)), "n_studies": int(df.study_doi.nunique()),
+    return {"method": method, "n_rows": len(df), "n_studies": int(df.study_doi.nunique()),
             "odds_ratio": float(np.exp(fit.params["sig"])),
             "ci": [float(np.exp(ci[0])), float(np.exp(ci[1]))],
             "pval": float(fit.pvalues["sig"])}
@@ -64,12 +63,12 @@ def secondary(df):
         "median_clocks_measured": float(per_study.measured.median()),
         "median_fraction_reaching_abstract": float(per_study.reported_fraction.median()),
         "studies_reporting_all_measured": int((per_study.reported_fraction == 1).sum()),
-        "n_studies": int(len(per_study))}
+        "n_studies": len(per_study)}
 
     # The Borrus false-positive signature, counted.
     sig1 = per_study[(per_study.significant == 1) & (per_study.measured >= 3)]
     out["one_significant_of_three_or_more"] = {
-        "n_studies": int(len(sig1)),
+        "n_studies": len(sig1),
         "of_studies_measuring_three_or_more": int((per_study.measured >= 3).sum())}
 
     # Funnel analogue: effect sizes by where they were reported.
@@ -78,7 +77,7 @@ def secondary(df):
                             ("supplement_only", df.prominence == "supplement_only")):
             vals = df.loc[mask, "effect_size"].dropna()
             out.setdefault("effect_size_by_location", {})[label] = {
-                "n": int(len(vals)),
+                "n": len(vals),
                 "median": float(vals.median()) if len(vals) else None,
                 "median_abs": float(vals.abs().median()) if len(vals) else None}
 
@@ -86,7 +85,7 @@ def secondary(df):
     reg = df[df.registry_prespecified.isin(["yes", "no"])]
     if len(reg):
         out["registry"] = {
-            "n_rows_with_registry": int(len(reg)),
+            "n_rows_with_registry": len(reg),
             "prespecified_and_prominent": int(((reg.registry_prespecified == "yes") &
                                                (reg.prominent == 1)).sum()),
             "not_prespecified_but_prominent": int(((reg.registry_prespecified == "no") &
@@ -116,7 +115,7 @@ def main():
                if p["ci"][0] <= 1 <= p["ci"][1] else "interval excludes 1")
     print(f"  -> {verdict}")
     s = report["secondary"]["measured_to_reported"]
-    print(f"\nSECONDARY")
+    print("\nSECONDARY")
     print(f"  median clocks measured per study: {s['median_clocks_measured']:.0f}")
     print(f"  median fraction reaching the abstract: {s['median_fraction_reaching_abstract']:.2f}")
     print(f"  studies reporting every clock they measured: "

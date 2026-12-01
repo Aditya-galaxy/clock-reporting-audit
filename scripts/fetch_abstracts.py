@@ -16,7 +16,6 @@ import re
 import shutil
 import ssl
 import subprocess
-import sys
 import time
 import urllib.parse
 import urllib.request
@@ -37,7 +36,7 @@ def get(url):
         if shutil.which("curl") is None:
             return ""
         done = subprocess.run(["curl", "-sL", "--max-time", "60", "-A", UA, url],
-                              capture_output=True)
+                              capture_output=True, check=False)
         return done.stdout.decode("utf-8", "replace") if done.returncode == 0 else ""
 
 
@@ -59,15 +58,15 @@ def record(pmid):
     def strip(s):
         return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
 
-    t = re.search(r"<ArticleTitle[^>]*>(.*?)</ArticleTitle>", xml, re.S)
+    t = re.search(r"<ArticleTitle[^>]*>(.*?)</ArticleTitle>", xml, re.DOTALL)
     # Structured abstracts carry a Label per section; keep the labels, they locate a result.
-    secs = re.findall(r'<AbstractText([^>]*)>(.*?)</AbstractText>', xml, re.S)
+    secs = re.findall(r'<AbstractText([^>]*)>(.*?)</AbstractText>', xml, re.DOTALL)
     parts = []
     for attrs, body in secs:
         lab = re.search(r'Label="([^"]*)"', attrs)
         txt = strip(body)
         parts.append(f"{lab.group(1)}: {txt}" if lab else txt)
-    j = re.search(r"<Title>(.*?)</Title>", xml, re.S)
+    j = re.search(r"<Title>(.*?)</Title>", xml, re.DOTALL)
     return {"pmid": pmid, "title": strip(t.group(1)) if t else "",
             "abstract": " ".join(parts), "journal": strip(j.group(1)) if j else "",
             "abstract_structured": bool([a for a, _ in secs if "Label=" in a])}

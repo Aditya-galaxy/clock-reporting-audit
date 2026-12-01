@@ -6,11 +6,11 @@
     "expected": 14.128571428571428,
     "z": 4.810780798739047,
     "mantel_haenszel_or": 27.92207792207792,
-    "n_finite_bootstrap": 1764,
-    "n_bootstrap": 2000,
+    "n_finite_bootstrap": 3524,
+    "n_bootstrap": 4000,
     "bootstrap_ci": [
-      8.74099025974026,
-      77.66166666666666
+      8.630264550264553,
+      78.39142857142856
     ],
     "status": "ok",
     "definition": "named in title or abstract",
@@ -23,11 +23,11 @@
     "expected": 13.461904761904762,
     "z": 5.005288765758562,
     "mantel_haenszel_or": 29.740259740259745,
-    "n_finite_bootstrap": 1764,
-    "n_bootstrap": 2000,
+    "n_finite_bootstrap": 3524,
+    "n_bootstrap": 4000,
     "bootstrap_ci": [
-      9.471683673469387,
-      80.785
+      9.390199474438605,
+      80.85285714285712
     ],
     "status": "ok",
     "definition": "named in a result-stating sentence of the abstract",
@@ -41,9 +41,9 @@
     "z": 2.2,
     "mantel_haenszel_or": Infinity,
     "n_finite_bootstrap": 0,
-    "n_bootstrap": 2000,
+    "n_bootstrap": 4000,
     "bootstrap_ci": null,
-    "status": "interval withheld: only 0 of 2000 resamples gave a finite estimate",
+    "status": "interval withheld: only 0 of 4000 resamples gave a finite estimate",
     "definition": "named in the title only",
     "n_rows_prominent_in_corpus": 4
   }

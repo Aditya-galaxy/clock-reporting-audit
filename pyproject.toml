@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "SIM", "PL", "RUF", "S", "ISC", "BLE", "C4", "UP"]
+ignore = [
+  "S310",  # urllib with a literal https URL is the point here
+  "S603", "S607",  # curl is invoked with a fixed argv, never a shell string
+  "PLR0912", "PLR0915", "PLR2004",  # analysis scripts are linear and use literal thresholds
+]
+
+[tool.ruff.lint.per-file-ignores]
+# analyse.py is frozen by the protocol: it was written before any study was extracted and is
+# not edited afterwards, including for lint. The assigned-and-unused `model` and the blind
+# `except` are deliberate, documenting the pre-declared fallback from mixed logit to a
+# cluster-robust logit. Changing the file to satisfy a linter would break the pre-registration.
+"scripts/analyse.py" = ["F841", "BLE001"]

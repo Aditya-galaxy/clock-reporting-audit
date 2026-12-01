@@ -37,8 +37,8 @@ CLOCKS = {
     "ExtrinsicAge": (r"extrinsic\s+epigenetic\s+age\s+acceleration|\bEEAA\b", "gen1"),
     # first generation
     "SkinBlood":   (r"skin[\s\-]*(?:and|&)?[\s\-]*blood\s*(?:clock)?|Horvath\s*2", "gen1"),
-    "Horvath":     (r"Horvath(?:'s)?(?:\s+(?:multi[\s\-]*tissue|pan[\s\-]*tissue))?"
-                    r"(?:\s+clock)?|\bHorvath\b", "gen1"),
+    "Horvath":     ((r"Horvath(?:'s)?(?:\s+(?:multi[\s\-]*tissue|pan[\s\-]*tissue))?"
+                     r"(?:\s+clock)?|\bHorvath\b"), "gen1"),
     "Hannum":      (r"Hannum(?:'s)?(?:\s+clock)?", "gen1"),
     "Zhang":       (r"Zhang(?:'s)?\s+(?:clock|elastic\s*net|BLUP)", "gen1"),
     "Lin":         (r"\bLin(?:'s)?\s+clock", "gen1"),
@@ -62,13 +62,16 @@ ORDER = ["PCPhenoAge", "PCGrimAge", "PCHorvath", "PCHannum", "GrimAgeV2",
          "Horvath", "Hannum", "Zhang", "Lin", "Weidner", "VidalBralo",
          "Telomere", "EpiToc", "MiAge", "Retroage", "StocZ", "Bohlin", "Knight"]
 
-assert set(ORDER) == set(CLOCKS), (set(ORDER) ^ set(CLOCKS))
+if set(ORDER) != set(CLOCKS):
+    # A clock in one and not the other is silently skipped or crashes at match time.
+    # Fail at import, where the cause is obvious.
+    raise RuntimeError(f"ORDER and CLOCKS disagree: {sorted(set(ORDER) ^ set(CLOCKS))}")
 
 # A generic mention is not a clock. Tracked separately: a study whose abstract says only
 # "epigenetic age decreased" has named no clock, which is itself a reporting fact.
 GENERIC = re.compile(
     r"epigenetic\s+(?:age|aging|clock)|DNA\s*methylation\s+age|DNAm\s+age|biological\s+age|"
-    r"methylation[\s\-]*based\s+age|pace\s+of\s+aging|age\s+acceleration", re.I)
+    r"methylation[\s\-]*based\s+age|pace\s+of\s+aging|age\s+acceleration", re.IGNORECASE)
 
 
 def find(text):
@@ -81,7 +84,7 @@ def find(text):
         pattern = CLOCKS[name][0]
         spans = []
         while True:
-            m = re.search(pattern, work, re.I)
+            m = re.search(pattern, work, re.IGNORECASE)
             if not m:
                 break
             spans.append((m.start(), m.end()))

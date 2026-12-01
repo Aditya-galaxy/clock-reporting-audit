@@ -18,9 +18,9 @@ import pandas as pd
 RCT = re.compile(
     r"randomi[sz]ed|randomi[sz]ation|randomly\s+assigned|placebo[\s\-]controlled|"
     r"cluster[\s\-]randomi|double[\s\-]blind|parallel[\s\-]group|cross[\s\-]over\s+study|"
-    r"intention[\s\-]to[\s\-]treat|allocat\w+\s+\(1:1\)|assigned\s+\(1:1\)", re.I)
+    r"intention[\s\-]to[\s\-]treat|allocat\w+\s+\(1:1\)|assigned\s+\(1:1\)", re.IGNORECASE)
 SINGLE = re.compile(r"single[\s\-]arm|open[\s\-]label\s+single|uncontrolled\s+(?:trial|study)|"
-                    r"one[\s\-]group|pre[\s\-]post\s+design", re.I)
+                    r"one[\s\-]group|pre[\s\-]post\s+design", re.IGNORECASE)
 
 
 def classify(text):
@@ -40,7 +40,8 @@ def main():
     ap.add_argument("--report", default="data/sources/design_coding.json")
     args = ap.parse_args()
 
-    recs = json.load(open(args.abstracts))["records"]
+    with open(args.abstracts) as fh:
+        recs = json.load(fh)["records"]
     df = pd.read_csv(args.corpus).fillna({"study_doi": ""})
 
     per_study, trail = {}, []

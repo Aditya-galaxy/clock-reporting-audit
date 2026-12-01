@@ -13,7 +13,6 @@ measured-clock denominator from this source is a floor, not a count.
 import argparse
 import json
 import re
-import sys
 
 import pandas as pd
 
@@ -46,7 +45,7 @@ def parse_clock_cell(text):
     found = []
     for name in ORDER:
         pattern, _gen = CLOCKS[name]
-        m = re.search(pattern + r"\s*:\s*([↓↑X])", remaining, re.I)
+        m = re.search(pattern + r"\s*:\s*([↓↑X])", remaining, re.IGNORECASE)
         if m:
             direction, significant = ARROW[m.group(1).upper() if m.group(1) == "x" else m.group(1)]
             found.append((name, direction, significant))
@@ -61,10 +60,17 @@ def main():
     ap.add_argument("--out", default="data/corpus_johnson_sinclair.csv")
     args = ap.parse_args()
 
-    raw = json.load(open(args.raw))
+    with open(args.raw) as fh:
+        raw = json.load(fh)
+    # The fetcher wraps its rows in a dict carrying the source URL and DOI, so the provenance
+    # travels with the data. Accept either that shape or a bare list of rows, because an earlier
+    # version of the fetcher wrote the bare list and files in that shape may still be around.
+    if isinstance(raw, dict):
+        raw = raw["rows"]
     rows, unmatched = [], []
     for rec in raw:
-        cell = rec.get("Next-generation clocks tested") or rec.get("Next-generation clock(s) tested", "")
+        cell = (rec.get("Next-generation clocks tested")
+                or rec.get("Next-generation clock(s) tested", ""))
         n = rec.get("Subject number") or rec.get("Subject #") or ""
         # Table 3's header is mislabelled: "Subject #" holds n, "Subject number" holds status.
         if not str(n).strip().isdigit():
@@ -92,7 +98,7 @@ def main():
     print(f"{len(raw)} table rows -> {len(df)} study x clock rows")
     print(f"distinct study references: {df.study_ref.nunique()}")
     print(f"distinct clocks: {df.clock.nunique()}")
-    print(f"\nclocks measured, by frequency:")
+    print("\nclocks measured, by frequency:")
     for clock, k in df.clock.value_counts().items():
         sig = int((df[df.clock == clock].significant == "yes").sum())
         print(f"  {clock:13s} measured {k:3d}  moved {sig:3d}  ({100*sig/k:4.0f}%)")

@@ -27,20 +27,20 @@ import sys
 import pandas as pd
 
 sys.path.insert(0, "scripts")
-import clock_aliases as CA  # noqa: E402
+import clock_aliases as CA
 
 # Words that make a sentence a claim about an outcome rather than a list of what was measured.
 RESULT = re.compile(
     r"\b(?:signific\w*|reduc\w+|decreas\w+|increas\w+|slow\w+|revers\w+|younger|older|"
     r"improv\w+|attenuat\w+|lower\w*|high\w+|chang\w+|accelerat\w+|decelerat\w+|"
     r"no\s+(?:effect|difference|change)|unchanged|p\s*[=<>]|p-value|95%\s*CI|"
-    r"beta\s*=|β\s*=|d\s*=|yielded|associat\w+)\b", re.I)
+    r"beta\s*=|β\s*=|d\s*=|yielded|associat\w+)\b", re.IGNORECASE)
 # Words that mark a sentence as describing what was measured.
 METHODS = re.compile(
     r"\b(?:we\s+(?:computed|calculated|measured|assessed|estimated|derived|used|applied)|"
     r"were\s+(?:computed|calculated|measured|assessed|estimated|derived)|"
     r"using|clocks?\s+(?:were|was)\s+(?:computed|calculated|measured)|"
-    r"outcomes?\s+(?:were|included)|included?\s+the\s+following)\b", re.I)
+    r"outcomes?\s+(?:were|included)|included?\s+the\s+following)\b", re.IGNORECASE)
 
 
 def classify(clock, title, abstract):
@@ -73,19 +73,26 @@ def main():
     ap.add_argument("--extra", default="results/abstract_only_findings.json")
     args = ap.parse_args()
 
-    recs = json.load(open(args.abstracts))["records"]
+    with open(args.abstracts) as fh:
+        recs = json.load(fh)["records"]
     df = pd.read_csv(args.corpus).fillna({"study_doi": ""})
 
     prom, insent, evid, pmid_col, jrn = [], [], [], [], []
     for _, r in df.iterrows():
         rec = recs.get(r.study_doi)
         if not rec:
-            prom.append("pending_fulltext"); insent.append(False); evid.append("")
-            pmid_col.append(""); jrn.append("")
+            prom.append("pending_fulltext")
+            insent.append(False)
+            evid.append("")
+            pmid_col.append("")
+            jrn.append("")
             continue
         p, s, e = classify(r.clock, rec["title"], rec["abstract"])
-        prom.append(p); insent.append(s); evid.append(e)
-        pmid_col.append(rec["pmid"]); jrn.append(rec["journal"])
+        prom.append(p)
+        insent.append(s)
+        evid.append(e)
+        pmid_col.append(rec["pmid"])
+        jrn.append(rec["journal"])
     df["prominence"] = prom
     df["abstract_result_sentence"] = insent
     df["prominence_evidence"] = evid

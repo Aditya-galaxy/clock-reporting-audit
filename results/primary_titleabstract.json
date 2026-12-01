@@ -19,5 +19,33 @@
       11.132756993073986
     ],
     "pval": 2.6049442938478224e-05
+  },
+  "secondary": {
+    "measured_to_reported": {
+      "median_clocks_measured": 3.0,
+      "median_fraction_reaching_abstract": 0.5,
+      "studies_reporting_all_measured": 18,
+      "n_studies": 41
+    },
+    "one_significant_of_three_or_more": {
+      "n_studies": 5,
+      "of_studies_measuring_three_or_more": 24
+    },
+    "effect_size_by_location": {
+      "abstract": {
+        "n": 0,
+        "median": null,
+        "median_abs": null
+      },
+      "supplement_only": {
+        "n": 0,
+        "median": null,
+        "median_abs": null
+      }
+    }
+  },
+  "sensitivity_main_text": {
+    "status": "withheld",
+    "reason": "pending_fulltext conflates results text, tables, supplements and silence, so scoring it as not-in-main-text would be false for an unknown share of rows"
   }
 }

@@ -125,13 +125,15 @@ def main():
     print(f"  arms where every abstracted clock was a null one: "
           f"{int((per.sig_and_prominent == 0).sum())} of {len(per)}")
 
-    json.dump({"n_arms_total": int(df.arm_key.nunique()),
+    with open(args.out, "w") as fh:
+
+        json.dump({"n_arms_total": int(df.arm_key.nunique()),
                "n_arms_discordant": int(sub.arm_key.nunique()),
-               "n_rows_contributing": int(len(sub)),
+               "n_rows_contributing": len(sub),
                "observed": obs, "expected": exp, "z": None if np.isnan(z) else float(z),
                "mantel_haenszel_or": float(mh), "permutation_p_one_sided": float(p),
                "n_permutations": args.iter,
-               "per_arm": rows}, open(args.out, "w"), indent=2)
+               "per_arm": rows}, fh, indent=2)
     print(f"\nwritten {args.out}")
 
 

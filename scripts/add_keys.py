@@ -43,7 +43,7 @@ def main():
     for ref, g in df.groupby("study_ref", sort=False):
         for i, a in enumerate(g.arm.drop_duplicates(), start=1):
             arm_no[(ref, a)] = i
-    df["arm_no"] = [arm_no[(r, a)] for r, a in zip(df.study_ref, df.arm)]
+    df["arm_no"] = [arm_no[(r, a)] for r, a in zip(df.study_ref, df.arm, strict=True)]
     df["arm_key"] = df.study_ref + " [arm " + df.arm_no.astype(str) + "]"
 
     # Dataset: the same signature appearing under more than one study reference.
@@ -66,7 +66,7 @@ def main():
                  set.intersection(*[set(g.clock) for _, g in
                                     df[df.dataset_sig == s].groupby("study_ref")]))}
             for s in overlap],
-        "remaining_duplicate_arm_clock_pairs": int(len(dupes)),
+        "remaining_duplicate_arm_clock_pairs": len(dupes),
     }
     df.drop(columns=["arm", "dataset_sig"]).to_csv(args.out, index=False)
     with open(args.report, "w") as fh:
