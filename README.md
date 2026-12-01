@@ -1,11 +1,54 @@
 # Which clock gets reported?
 
-**A reporting audit of epigenetic ageing intervention studies. Protocol written and analysis code
-frozen before any study was extracted.**
+**A meta-epidemiological study of selective outcome reporting in epigenetic ageing intervention
+trials. Protocol pre-registered and analysis code frozen before any study was extracted.**
 
 When a trial measures five epigenetic clocks and reports that an intervention slowed ageing, how
 many clocks did it measure, how many reached the abstract, and does a clock's chance of reaching
 the abstract depend on whether it moved?
+
+## Design and terminology
+
+**Design.** Meta-epidemiological study: the unit of analysis is a published study, and the
+outcome is a property of how that study reported, not of the intervention it tested.
+
+**Phenomenon.** The target is **selective outcome reporting**, also called outcome reporting bias
+(ORB): the published account of a study emphasises outcomes according to their results. The
+canonical demonstration is Chan et al. (JAMA 2004), who compared trial protocols against the
+resulting publications; the standard assessment framework is ORBIT (Kirkham et al., BMJ 2019).
+
+**Where this study differs from classical ORB work.** Chan and ORBIT compare a protocol or
+registry entry against the publication, and so can detect an outcome that was measured and never
+reported at all. This study has no protocols. It compares the set of clocks a source review
+records as *measured* against the subset a paper names in its *title or abstract*, so it measures
+differential prominence among reported outcomes rather than outright omission. That is a weaker
+contrast and it is stated here rather than discovered in review.
+
+| Term used here | Standard term | Definition in this study |
+|---|---|---|
+| `prominence` | reporting prominence | highest location a clock result reaches in its paper |
+| `prominent` | — | reached the title or abstract (the pre-specified primary dichotomy) |
+| `significant` | — | as the source paper defines it, not re-tested here |
+| arm | independent comparison | a study may contribute more than one |
+| `dataset_shared` | participant overlap | two reports drawing on the same participants |
+| within-arm test | conditional (stratified) analysis | between-study confounding cannot contribute |
+| height, type 2 diabetes | negative control outcome | in the companion MR repository |
+
+**Estimand.** The odds ratio for a clock result reaching the title or abstract, significant
+versus null, conditional on the study. A literature with no result-dependent reporting gives 1.
+
+**Reporting standards.** Corpus construction follows PRISMA 2020 in structure (sources, eligibility,
+flow, and reasons for exclusion are recorded in `data/sources/`), with the deviation that the
+sampling frame is a published review's tables rather than a database search. Deviations from the
+pre-registered protocol are listed in `results/FINDINGS.md` rather than silently absorbed.
+
+## Key references
+
+| | |
+|---|---|
+| Chan et al. 2004, *JAMA*, selective outcome reporting | PMID 15161896, doi 10.1001/jama.291.20.2457 |
+| Kirkham et al. 2019, *BMJ*, ORB assessment (ORBIT) | PMID 30266736, doi 10.1136/bmj.k3802 |
+| Johnson and Sinclair 2026, *Front Genet*, the sampling frame | doi 10.3389/fgene.2026.1836446 |
 
 ## Why
 

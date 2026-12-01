@@ -1,6 +1,21 @@
-# Which clock gets reported? A reporting audit of epigenetic ageing trials
+# Which clock gets reported?
 
-**Pre-registered protocol. Written before any data extraction.**
+**A meta-epidemiological study of selective outcome reporting in epigenetic ageing intervention
+trials. Pre-registered protocol, written before any data extraction.**
+
+**Design.** Meta-epidemiological study. The unit of analysis is a published study; the outcome is
+a property of its reporting, not of the intervention it tested.
+
+**Phenomenon under study.** Selective outcome reporting, also called outcome reporting bias
+(ORB). Canonical demonstration: Chan et al., JAMA 2004 (PMID 15161896). Standard assessment
+framework: ORBIT, Kirkham et al., BMJ 2019 (PMID 30266736).
+
+**Relation to classical ORB methodology.** ORBIT compares a registry entry or protocol against
+the publication and can therefore detect an outcome measured and never reported. This study has
+no protocols; it compares clocks recorded as measured by a source review against those a paper
+names in its title or abstract. It therefore estimates differential prominence among reported
+outcomes, not outright omission. This is the weaker of the two contrasts and is declared here
+rather than discovered at review.
 
 ## The question
 
