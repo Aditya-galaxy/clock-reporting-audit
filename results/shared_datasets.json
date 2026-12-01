@@ -1,0 +1,22 @@
+{
+  "arms_per_study": {
+    "Anderson et al. (2026)": 2,
+    "Ying et al. (2024)": 2
+  },
+  "shared_datasets": [
+    {
+      "dataset_id": "ds40",
+      "signature": "Umbilical cord plasma concentrate | 10 weeks | 18",
+      "studies": [
+        "Clement et al. (2022)",
+        "Ying et al. (2024)"
+      ],
+      "rows": 8,
+      "clocks_in_common": [
+        "GrimAge",
+        "PhenoAge"
+      ]
+    }
+  ],
+  "remaining_duplicate_arm_clock_pairs": 0
+}

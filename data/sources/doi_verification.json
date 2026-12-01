@@ -1,0 +1,416 @@
+{
+ "n_checked": 41,
+ "n_mismatch": 0,
+ "verification": [
+  {
+   "study_ref": "Anderson et al. (2026)",
+   "doi": "10.64898/2026.03.23.26349105",
+   "status": "ok",
+   "crossref_first_author": "anderson",
+   "crossref_year": 2026,
+   "crossref_title": "An FDA-Approved Tenofovir Alafenamide-Based Antiretroviral Therapy Reduces Biological Age in Healthy Adults: First Human Proof-of-Concept for Retrotransposon-Targeted Gerotherapeutics",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Corley et al. (2026)",
+   "doi": "10.1093/cid/ciaf247",
+   "status": "ok",
+   "crossref_first_author": "corley",
+   "crossref_year": 2025,
+   "crossref_title": "Effect of Pitavastatin on Epigenetic Aging Biomarkers in People With HIV: Pilot Substudy of the REPRIEVE Trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Yan et al. (2026)",
+   "doi": "10.1002/adbi.202500710",
+   "status": "ok",
+   "crossref_first_author": "yan",
+   "crossref_year": 2026,
+   "crossref_title": "PRC2\u2010Related Epigenetic Age Acceleration in Acute Myeloid Leukemia with\n                    <i>DNMT3A</i>\n                    and\n                    <i>IDH2</i>\n                    Mutations",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Corley et al. (2025)",
+   "doi": "10.1101/2025.07.09.25331038",
+   "status": "ok",
+   "crossref_first_author": "corley",
+   "crossref_year": 2025,
+   "crossref_title": "Semaglutide Slows Epigenetic Aging in People with HIV-associated lipohypertrophy: Evidence from a Randomized Controlled Trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Dawson et al. (2025)",
+   "doi": "10.1038/s41398-025-03683-y",
+   "status": "ok",
+   "crossref_first_author": "dawson",
+   "crossref_year": 2025,
+   "crossref_title": "Epigenetic aging and DNA methylation biomarker changes following ketamine treatment in patients with MDD and PTSD: a pilot study",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Reading et al. (2025)",
+   "doi": "10.3389/fnins.2025.1516746",
+   "status": "ok",
+   "crossref_first_author": "reading",
+   "crossref_year": 2025,
+   "crossref_title": "An exploratory analysis of bezisterim treatment associated with decreased biological age acceleration, and improved clinical measure and biomarker changes in mild-to-moderate probable Alzheimer's disease",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Corley et al. (2024)",
+   "doi": "10.1111/acel.13926",
+   "status": "ok",
+   "crossref_first_author": "corley",
+   "crossref_year": 2023,
+   "crossref_title": "Cell\u2010type specific impact of metformin on monocyte epigenetic age reversal in virally suppressed older people living with <scp>HIV</scp>",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Esteban-Cantos et al. (2021)",
+   "doi": "10.1016/S2352-3018(21)00006-0",
+   "status": "ok",
+   "crossref_first_author": "esteban-cantos",
+   "crossref_year": 2021,
+   "crossref_title": "Epigenetic age acceleration changes 2 years after antiretroviral therapy initiation in adults with HIV: a substudy of the NEAT001/ANRS143 randomised trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Fahy et al. (2019)",
+   "doi": "10.1111/acel.13028",
+   "status": "ok",
+   "crossref_first_author": "fahy",
+   "crossref_year": 2019,
+   "crossref_title": "Reversal of epigenetic aging and immunosenescent trends in humans",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Li et al. (2026)",
+   "doi": "10.1038/s41591-026-04239-3",
+   "status": "ok",
+   "crossref_first_author": "li",
+   "crossref_year": 2026,
+   "crossref_title": "Effects of daily multivitamin\u2013multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Olaso-Gonzalez et al. (2026)",
+   "doi": "10.1111/acel.70376",
+   "status": "ok",
+   "crossref_first_author": "olaso\u2010gonzalez",
+   "crossref_year": 2026,
+   "crossref_title": "A Multidomain Lifestyle Intervention Is Associated With Improved Functional Trajectories and Favorable Changes in Epigenetic Aging Markers in Frail Older Adults: A Randomized Controlled Trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Van Damme et al. (2026)",
+   "doi": "10.1007/s11357-025-02076-9",
+   "status": "ok",
+   "crossref_first_author": "van damme",
+   "crossref_year": 2026,
+   "crossref_title": "Epigenetic age deceleration reflects exercise-induced cardiorespiratory fitness improvements",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Bischoff-Ferrari et al. (2025)",
+   "doi": "10.1038/s43587-024-00793-y",
+   "status": "ok",
+   "crossref_first_author": "bischoff-ferrari",
+   "crossref_year": 2025,
+   "crossref_title": "Individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks of biological aging in older adults from the DO-HEALTH trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Carreras-Gallo et al. (2025)",
+   "doi": "10.18632/aging.206221",
+   "status": "ok",
+   "crossref_first_author": "carreras-gallo",
+   "crossref_year": 2025,
+   "crossref_title": "Effects of a natural ingredients-based intervention targeting the hallmarks of aging on epigenetic clocks, physical function, and body composition: a single-arm clinical trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Chapnick et al. (2025)",
+   "doi": "10.1101/2025.09.25.678652",
+   "status": "ok",
+   "crossref_first_author": "chapnick",
+   "crossref_year": 2025,
+   "crossref_title": "Early-life nutrition supplementation and epigenetic age in middle-adulthood among Guatemalan adults",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Minami et al. (2025)",
+   "doi": "10.1177/13872877251360230",
+   "status": "ok",
+   "crossref_first_author": "minami",
+   "crossref_year": 2025,
+   "crossref_title": "Preliminary longitudinal epigenetic clock analyses of patients with mild cognitive impairment through nutritional intervention",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Ying et al. (2024)",
+   "doi": "10.1038/s43587-023-00557-0",
+   "status": "ok",
+   "crossref_first_author": "ying",
+   "crossref_year": 2024,
+   "crossref_title": "Causality-enriched epigenetic age uncouples damage and adaptation",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Waziry et al. (2023)",
+   "doi": "10.1038/s43587-022-00357-y",
+   "status": "ok",
+   "crossref_first_author": "waziry",
+   "crossref_year": 2023,
+   "crossref_title": "Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Fiorito et al. (2021)",
+   "doi": "10.1111/acel.13439",
+   "status": "ok",
+   "crossref_first_author": "fiorito",
+   "crossref_year": 2021,
+   "crossref_title": "DNA methylation\u2010based biomarkers of aging were slowed down in a two\u2010year diet and physical activity intervention trial: the DAMA study",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Borsky et al. (2025)",
+   "doi": "10.1038/s41598-025-05396-0",
+   "status": "ok",
+   "crossref_first_author": "borsky",
+   "crossref_year": 2025,
+   "crossref_title": "Human clinical trial of plasmapheresis effects on biomarkers of aging (efficacy and safety trial)",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Merrill et al. (2024)",
+   "doi": "10.1001/jamanetworkopen.2024.24815",
+   "status": "ok",
+   "crossref_first_author": "merrill",
+   "crossref_year": 2024,
+   "crossref_title": "Telehealth Parenting Program and Salivary Epigenetic Biomarkers in Preschool Children With Developmental Delay",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Neytchev et al. (2024)",
+   "doi": "10.1111/joim.13724",
+   "status": "ok",
+   "crossref_first_author": "neytchev",
+   "crossref_year": 2023,
+   "crossref_title": "Epigenetic clocks indicate that kidney transplantation and not dialysis mitigate the effects of renal ageing",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Clement et al. (2022)",
+   "doi": "10.1111/acel.13696",
+   "status": "ok",
+   "crossref_first_author": "clement",
+   "crossref_year": 2022,
+   "crossref_title": "Umbilical cord plasma concentrate has beneficial effects on <scp>DNA</scp> methylation <scp>GrimAge</scp> and human clinical biomarkers",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Alkema et al. (2026)",
+   "doi": "10.1080/17501911.2026.2645001",
+   "status": "ok",
+   "crossref_first_author": "alkema",
+   "crossref_year": 2026,
+   "crossref_title": "S-adenosylmethionine as an epigenetic treatment of depression in adults with childhood trauma",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Marcelo-Calvo et al. (2026)",
+   "doi": "10.1016/j.eclinm.2026.103874",
+   "status": "ok",
+   "crossref_first_author": "marcelo-calvo",
+   "crossref_year": 2026,
+   "crossref_title": "Metformin and epigenetic age in non-diabetic older people with HIV in Madrid (METFORAGING): a double-blind, randomised, placebo-controlled, pilot trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Robinson et al. (2026)",
+   "doi": "10.3389/fnut.2026.1750030",
+   "status": "ok",
+   "crossref_first_author": "robinson",
+   "crossref_year": 2026,
+   "crossref_title": "Epigenetic and microbiome responses to greens supplementation in obese older adults: results from a randomized crossover-controlled trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Stanfield et al. (2026)",
+   "doi": "10.1002/jcsm.70274",
+   "status": "ok",
+   "crossref_first_author": "stanfield",
+   "crossref_year": 2026,
+   "crossref_title": "Exercise and Weekly Sirolimus (Rapamycin) in Older Adults: RAPA\u2010EX\u201001 Randomised, Double\u2010Blind, Placebo\u2010Controlled Trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Kou et al. (2025)",
+   "doi": "10.1111/acel.70224",
+   "status": "ok",
+   "crossref_first_author": "kou",
+   "crossref_year": 2025,
+   "crossref_title": "Epigenetic Age Acceleration and Cardiometabolic Biomarkers in Response to Weight\u2010Loss Dietary Interventions Among Obese Individuals: The\n                    <scp>MACRO</scp>\n                    Trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Ndhlovu et al. (2025)",
+   "doi": "10.1093/infdis/jiaf430",
+   "status": "ok",
+   "crossref_first_author": "ndhlovu",
+   "crossref_year": 2025,
+   "crossref_title": "Virological and Immunological Outcomes of Combined Therapeutic Interventions and Dendritic Cell Therapy in People With HIV",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Weber et al. (2025)",
+   "doi": "10.1037/hea0001495",
+   "status": "ok",
+   "crossref_first_author": "weber",
+   "crossref_year": 2025,
+   "crossref_title": "Relationship intervention moderates the association between substance use and biological aging among Black adults.",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Lee et al. (2024)",
+   "doi": "10.18632/aging.205581",
+   "status": "ok",
+   "crossref_first_author": "lee",
+   "crossref_year": 2024,
+   "crossref_title": "Exploring the effects of Dasatinib, Quercetin, and Fisetin on DNA methylation clocks: a longitudinal study on senolytic interventions",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "McGee et al. (2024)",
+   "doi": "10.1007/s11357-024-01138-8",
+   "status": "ok",
+   "crossref_first_author": "mcgee",
+   "crossref_year": 2024,
+   "crossref_title": "A combination nutritional supplement reduces DNA methylation age only in older adults with a raised epigenetic age",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Michels and Binder (2024)",
+   "doi": "10.1080/15592294.2023.2293410",
+   "status": "ok",
+   "crossref_first_author": "michels",
+   "crossref_year": 2023,
+   "crossref_title": "Impact of folic acid supplementation on the epigenetic profile in healthy unfortified individuals \u2013 a randomized intervention trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Orr et al. (2024)",
+   "doi": "10.1007/s11357-023-00999-9",
+   "status": "ok",
+   "crossref_first_author": "orr",
+   "crossref_year": 2023,
+   "crossref_title": "A randomized placebo-controlled trial of nicotinamide riboside in older adults with mild cognitive impairment",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Perlmutter et al. (2024)",
+   "doi": "10.3389/fnut.2024.1474597",
+   "status": "ok",
+   "crossref_first_author": "perlmutter",
+   "crossref_year": 2024,
+   "crossref_title": "The impact of a polyphenol-rich supplement on epigenetic and cellular markers of immune age: a pilot clinical study",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Katrinli et al. (2023)",
+   "doi": "10.1038/s41386-023-01537-z",
+   "status": "ok",
+   "crossref_first_author": "katrinli",
+   "crossref_year": 2023,
+   "crossref_title": "DNA methylation GrimAge acceleration in US military veterans with PTSD",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Loh et al. (2023)",
+   "doi": "10.1186/s40001-023-01145-z",
+   "status": "ok",
+   "crossref_first_author": "loh",
+   "crossref_year": 2023,
+   "crossref_title": "Exercise and epigenetic ages in older adults with myeloid malignancies",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Yaskolka Meir et al. (2023)",
+   "doi": "10.1186/s12916-023-03067-3",
+   "status": "ok",
+   "crossref_first_author": "yaskolka meir",
+   "crossref_year": 2023,
+   "crossref_title": "The effect of polyphenols on DNA methylation-assessed biological age attenuation: the DIRECT PLUS randomized controlled trial",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Lei et al. (2022)",
+   "doi": "10.1111/famp.12715",
+   "status": "ok",
+   "crossref_first_author": "lei",
+   "crossref_year": 2021,
+   "crossref_title": "Intervention effects on self\u2010control decrease speed of biological aging mediated by changes in substance use: A longitudinal study of African American youth",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Nwanaji-Enwerem et al. (2021)",
+   "doi": "10.1186/s13148-021-01218-y",
+   "status": "ok",
+   "crossref_first_author": "nwanaji-enwerem",
+   "crossref_year": 2021,
+   "crossref_title": "An epigenetic aging analysis of randomized metformin and weight loss interventions in overweight postmenopausal breast cancer survivors",
+   "author_ok": true,
+   "year_ok": true
+  },
+  {
+   "study_ref": "Petersen et al. (2021)",
+   "doi": "10.1186/s13148-021-01031-7",
+   "status": "ok",
+   "crossref_first_author": "petersen",
+   "crossref_year": 2021,
+   "crossref_title": "Weight management intervention identifies association of decreased DNA methylation age with improved functional age measures in older adults with obesity",
+   "author_ok": true,
+   "year_ok": true
+  }
+ ]
+}

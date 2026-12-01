@@ -1,0 +1,23 @@
+{
+  "crosstab": {
+    "0": {
+      "0": 72,
+      "1": 13
+    },
+    "1": {
+      "0": 33,
+      "1": 34
+    }
+  },
+  "primary": {
+    "method": "logit with study-clustered robust SEs (declared fallback)",
+    "n_rows": 152,
+    "n_studies": 41,
+    "odds_ratio": 5.174811421919633,
+    "ci": [
+      2.4053945728887904,
+      11.132756993073986
+    ],
+    "pval": 2.6049442938478224e-05
+  }
+}

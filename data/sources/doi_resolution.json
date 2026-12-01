@@ -1,0 +1,210 @@
+{
+ "source_url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1836446/full",
+ "resolution": [
+  {
+   "study_ref": "Alkema et al. (2026)",
+   "doi": "10.1080/17501911.2026.2645001",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Anderson et al. (2026)",
+   "doi": "10.64898/2026.03.23.26349105",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Bischoff-Ferrari et al. (2025)",
+   "doi": "10.1038/s43587-024-00793-y",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Borsky et al. (2025)",
+   "doi": "10.1038/s41598-025-05396-0",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Carreras-Gallo et al. (2025)",
+   "doi": "10.18632/aging.206221",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Chapnick et al. (2025)",
+   "doi": "10.1101/2025.09.25.678652",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Clement et al. (2022)",
+   "doi": "10.1111/acel.13696",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Corley et al. (2024)",
+   "doi": "10.1111/acel.13926",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Corley et al. (2025)",
+   "doi": "10.1101/2025.07.09.25331038",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Corley et al. (2026)",
+   "doi": "10.1093/cid/ciaf247",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Dawson et al. (2025)",
+   "doi": "10.1038/s41398-025-03683-y",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Esteban-Cantos et al. (2021)",
+   "doi": "10.1016/S2352-3018(21)00006-0",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Fahy et al. (2019)",
+   "doi": "10.1111/acel.13028",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Fiorito et al. (2021)",
+   "doi": "10.1111/acel.13439",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Katrinli et al. (2023)",
+   "doi": "10.1038/s41386-023-01537-z",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Kou et al. (2025)",
+   "doi": "10.1111/acel.70224",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Lee et al. (2024)",
+   "doi": "10.18632/aging.205581",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Lei et al. (2022)",
+   "doi": "10.1111/famp.12715",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Li et al. (2026)",
+   "doi": "10.1038/s41591-026-04239-3",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Loh et al. (2023)",
+   "doi": "10.1186/s40001-023-01145-z",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Marcelo-Calvo et al. (2026)",
+   "doi": "10.1016/j.eclinm.2026.103874",
+   "status": "unique"
+  },
+  {
+   "study_ref": "McGee et al. (2024)",
+   "doi": "10.1007/s11357-024-01138-8",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Merrill et al. (2024)",
+   "doi": "10.1001/jamanetworkopen.2024.24815",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Michels and Binder (2024)",
+   "doi": "10.1080/15592294.2023.2293410",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Minami et al. (2025)",
+   "doi": "10.1177/13872877251360230",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Ndhlovu et al. (2025)",
+   "doi": "10.1093/infdis/jiaf430",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Neytchev et al. (2024)",
+   "doi": "10.1111/joim.13724",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Nwanaji-Enwerem et al. (2021)",
+   "doi": "10.1186/s13148-021-01218-y",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Olaso-Gonzalez et al. (2026)",
+   "doi": "10.1111/acel.70376",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Orr et al. (2024)",
+   "doi": "10.1007/s11357-023-00999-9",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Perlmutter et al. (2024)",
+   "doi": "10.3389/fnut.2024.1474597",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Petersen et al. (2021)",
+   "doi": "10.1186/s13148-021-01031-7",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Reading et al. (2025)",
+   "doi": "10.3389/fnins.2025.1516746",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Robinson et al. (2026)",
+   "doi": "10.3389/fnut.2026.1750030",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Stanfield et al. (2026)",
+   "doi": "10.1002/jcsm.70274",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Van Damme et al. (2026)",
+   "doi": "10.1007/s11357-025-02076-9",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Waziry et al. (2023)",
+   "doi": "10.1038/s43587-022-00357-y",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Weber et al. (2025)",
+   "doi": "10.1037/hea0001495",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Yan et al. (2026)",
+   "doi": "10.1002/adbi.202500710",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Yaskolka Meir et al. (2023)",
+   "doi": "10.1186/s12916-023-03067-3",
+   "status": "unique"
+  },
+  {
+   "study_ref": "Ying et al. (2024)",
+   "doi": "10.1038/s43587-023-00557-0",
+   "status": "unique"
+  }
+ ]
+}

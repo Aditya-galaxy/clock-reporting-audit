@@ -1,0 +1,199 @@
+{
+ "clocks_hidden_by_review_scope": [
+  {
+   "study_ref": "Corley et al. (2025)",
+   "doi": "10.1101/2025.07.09.25331038",
+   "clocks_in_abstract_not_in_review_table": [
+    "GrimAge",
+    "GrimAgeV2",
+    "Retroage"
+   ],
+   "generations": {
+    "GrimAge": "gen2",
+    "GrimAgeV2": "gen2",
+    "Retroage": "other"
+   }
+  },
+  {
+   "study_ref": "Esteban-Cantos et al. (2021)",
+   "doi": "10.1016/S2352-3018(21)00006-0",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum",
+    "Horvath"
+   ],
+   "generations": {
+    "Hannum": "gen1",
+    "Horvath": "gen1"
+   }
+  },
+  {
+   "study_ref": "Li et al. (2026)",
+   "doi": "10.1038/s41591-026-04239-3",
+   "clocks_in_abstract_not_in_review_table": [
+    "PCHannum",
+    "PCHorvath"
+   ],
+   "generations": {
+    "PCHannum": "gen1",
+    "PCHorvath": "gen1"
+   }
+  },
+  {
+   "study_ref": "Van Damme et al. (2026)",
+   "doi": "10.1007/s11357-025-02076-9",
+   "clocks_in_abstract_not_in_review_table": [
+    "GrimAge"
+   ],
+   "generations": {
+    "GrimAge": "gen2"
+   }
+  },
+  {
+   "study_ref": "Bischoff-Ferrari et al. (2025)",
+   "doi": "10.1038/s43587-024-00793-y",
+   "clocks_in_abstract_not_in_review_table": [
+    "GrimAge",
+    "PhenoAge"
+   ],
+   "generations": {
+    "GrimAge": "gen2",
+    "PhenoAge": "gen2"
+   }
+  },
+  {
+   "study_ref": "Borsky et al. (2025)",
+   "doi": "10.1038/s41598-025-05396-0",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum"
+   ],
+   "generations": {
+    "Hannum": "gen1"
+   }
+  },
+  {
+   "study_ref": "Neytchev et al. (2024)",
+   "doi": "10.1111/joim.13724",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum",
+    "Horvath"
+   ],
+   "generations": {
+    "Hannum": "gen1",
+    "Horvath": "gen1"
+   }
+  },
+  {
+   "study_ref": "Marcelo-Calvo et al. (2026)",
+   "doi": "10.1016/j.eclinm.2026.103874",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum",
+    "Horvath",
+    "PCHannum",
+    "PCHorvath",
+    "Telomere"
+   ],
+   "generations": {
+    "Hannum": "gen1",
+    "Horvath": "gen1",
+    "PCHannum": "gen1",
+    "PCHorvath": "gen1",
+    "Telomere": "other"
+   }
+  },
+  {
+   "study_ref": "Robinson et al. (2026)",
+   "doi": "10.3389/fnut.2026.1750030",
+   "clocks_in_abstract_not_in_review_table": [
+    "Horvath"
+   ],
+   "generations": {
+    "Horvath": "gen1"
+   }
+  },
+  {
+   "study_ref": "McGee et al. (2024)",
+   "doi": "10.1007/s11357-024-01138-8",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum",
+    "Horvath"
+   ],
+   "generations": {
+    "Hannum": "gen1",
+    "Horvath": "gen1"
+   }
+  },
+  {
+   "study_ref": "Yaskolka Meir et al. (2023)",
+   "doi": "10.1186/s12916-023-03067-3",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum",
+    "Horvath",
+    "SkinBlood"
+   ],
+   "generations": {
+    "Hannum": "gen1",
+    "Horvath": "gen1",
+    "SkinBlood": "gen1"
+   }
+  },
+  {
+   "study_ref": "Petersen et al. (2021)",
+   "doi": "10.1186/s13148-021-01031-7",
+   "clocks_in_abstract_not_in_review_table": [
+    "Hannum",
+    "Horvath"
+   ],
+   "generations": {
+    "Hannum": "gen1",
+    "Horvath": "gen1"
+   }
+  }
+ ],
+ "abstracts_with_generic_aging_claim_and_no_named_clock": [
+  {
+   "study_ref": "Reading et al. (2025)",
+   "doi": "10.3389/fnins.2025.1516746",
+   "title": "An exploratory analysis of bezisterim treatment associated with decreased biological age acceleration, and improved clinical measure and biomarker changes in mild-to-moderate probable Alzheimer's disease."
+  },
+  {
+   "study_ref": "Carreras-Gallo et al. (2025)",
+   "doi": "10.18632/aging.206221",
+   "title": "Effects of a natural ingredients-based intervention targeting the hallmarks of aging on epigenetic clocks, physical function, and body composition: a single-arm clinical trial."
+  },
+  {
+   "study_ref": "Alkema et al. (2026)",
+   "doi": "10.1080/17501911.2026.2645001",
+   "title": "S-adenosylmethionine as an epigenetic treatment of depression in adults with childhood trauma."
+  },
+  {
+   "study_ref": "Stanfield et al. (2026)",
+   "doi": "10.1002/jcsm.70274",
+   "title": "Exercise and Weekly Sirolimus (Rapamycin) in Older Adults: RAPA-EX-01 Randomised, Double-Blind, Placebo-Controlled Trial."
+  },
+  {
+   "study_ref": "Ndhlovu et al. (2025)",
+   "doi": "10.1093/infdis/jiaf430",
+   "title": "Virological and Immunological Outcomes of Combined Therapeutic Interventions and Dendritic Cell Therapy in People With HIV."
+  },
+  {
+   "study_ref": "Lee et al. (2024)",
+   "doi": "10.18632/aging.205581",
+   "title": "Exploring the effects of Dasatinib, Quercetin, and Fisetin on DNA methylation clocks: a longitudinal study on senolytic interventions."
+  },
+  {
+   "study_ref": "Michels and Binder (2024)",
+   "doi": "10.1080/15592294.2023.2293410",
+   "title": "Impact of folic acid supplementation on the epigenetic profile in healthy unfortified individuals - a randomized intervention trial."
+  },
+  {
+   "study_ref": "Perlmutter et al. (2024)",
+   "doi": "10.3389/fnut.2024.1474597",
+   "title": "The impact of a polyphenol-rich supplement on epigenetic and cellular markers of immune age: a pilot clinical study."
+  },
+  {
+   "study_ref": "Nwanaji-Enwerem et al. (2021)",
+   "doi": "10.1186/s13148-021-01218-y",
+   "title": "An epigenetic aging analysis of randomized metformin and weight loss interventions in overweight postmenopausal breast cancer survivors."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+  "n_arms_total": 43,
+  "n_arms_discordant": 17,
+  "n_rows_contributing": 93,
+  "observed": 24.0,
+  "expected": 14.128571428571428,
+  "z": 4.810780798739047,
+  "mantel_haenszel_or": 27.92207792207792,
+  "permutation_p_one_sided": 9.999950000249999e-06,
+  "n_permutations": 200000,
+  "per_arm": [
+    {
+      "arm": "Anderson et al. (2026) [arm 1]",
+      "n_clocks": 10,
+      "n_sig": 4,
+      "n_prominent": 2,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Anderson et al. (2026) [arm 2]",
+      "n_clocks": 10,
+      "n_sig": 1,
+      "n_prominent": 2,
+      "sig_and_prominent": 0,
+      "null_and_prominent": 2
+    },
+    {
+      "arm": "Bischoff-Ferrari et al. (2025) [arm 1]",
+      "n_clocks": 5,
+      "n_sig": 3,
+      "n_prominent": 2,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Borsky et al. (2025) [arm 1]",
+      "n_clocks": 6,
+      "n_sig": 3,
+      "n_prominent": 2,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Carreras-Gallo et al. (2025) [arm 1]",
+      "n_clocks": 8,
+      "n_sig": 1,
+      "n_prominent": 0,
+      "sig_and_prominent": 0,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Clement et al. (2022) [arm 1]",
+      "n_clocks": 2,
+      "n_sig": 1,
+      "n_prominent": 1,
+      "sig_and_prominent": 1,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Corley et al. (2024) [arm 1]",
+      "n_clocks": 3,
+      "n_sig": 2,
+      "n_prominent": 2,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Corley et al. (2025) [arm 1]",
+      "n_clocks": 10,
+      "n_sig": 6,
+      "n_prominent": 4,
+      "sig_and_prominent": 4,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Corley et al. (2026) [arm 1]",
+      "n_clocks": 2,
+      "n_sig": 1,
+      "n_prominent": 2,
+      "sig_and_prominent": 1,
+      "null_and_prominent": 1
+    },
+    {
+      "arm": "Dawson et al. (2025) [arm 1]",
+      "n_clocks": 7,
+      "n_sig": 1,
+      "n_prominent": 3,
+      "sig_and_prominent": 1,
+      "null_and_prominent": 2
+    },
+    {
+      "arm": "Li et al. (2026) [arm 1]",
+      "n_clocks": 3,
+      "n_sig": 2,
+      "n_prominent": 3,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 1
+    },
+    {
+      "arm": "Minami et al. (2025) [arm 1]",
+      "n_clocks": 4,
+      "n_sig": 2,
+      "n_prominent": 2,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Olaso-Gonzalez et al. (2026) [arm 1]",
+      "n_clocks": 3,
+      "n_sig": 1,
+      "n_prominent": 1,
+      "sig_and_prominent": 1,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Reading et al. (2025) [arm 1]",
+      "n_clocks": 3,
+      "n_sig": 1,
+      "n_prominent": 0,
+      "sig_and_prominent": 0,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Waziry et al. (2023) [arm 1]",
+      "n_clocks": 5,
+      "n_sig": 1,
+      "n_prominent": 3,
+      "sig_and_prominent": 1,
+      "null_and_prominent": 2
+    },
+    {
+      "arm": "Ying et al. (2024) [arm 1]",
+      "n_clocks": 6,
+      "n_sig": 2,
+      "n_prominent": 2,
+      "sig_and_prominent": 2,
+      "null_and_prominent": 0
+    },
+    {
+      "arm": "Ying et al. (2024) [arm 2]",
+      "n_clocks": 6,
+      "n_sig": 2,
+      "n_prominent": 2,
+      "sig_and_prominent": 1,
+      "null_and_prominent": 1
+    }
+  ]
+}

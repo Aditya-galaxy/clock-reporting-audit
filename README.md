@@ -66,3 +66,13 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 The analysis script was written before extraction and is not to be edited after real rows exist.
 If it has to change, the change and its reason go in the commit history where a reader can see
 them.
+
+## Findings so far
+
+The pre-registered primary analysis is complete for the title and abstract tier:
+a clock result reaches a paper's title or abstract 72% of the time when significant and
+31% of the time when null (OR 5.17 [2.41, 11.13], p = 2.6e-5). Conditioning on the arm, which
+removes every between-paper difference, the effect holds (permutation p = 1e-5). Full write-up,
+including what would overturn it, in [results/FINDINGS.md](results/FINDINGS.md).
+
+The finer prominence tiers still need the full papers.

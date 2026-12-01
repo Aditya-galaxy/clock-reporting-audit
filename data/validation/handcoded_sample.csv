@@ -1,0 +1,31 @@
+study_ref,clock,hand_prominence,hand_result_sentence,note
+Anderson et al. (2026),AdaptAge,pending_fulltext,False,
+Anderson et al. (2026),DamAge,pending_fulltext,False,
+Anderson et al. (2026),GrimAge,pending_fulltext,False,
+Anderson et al. (2026),GrimAgeV2,pending_fulltext,False,
+Anderson et al. (2026),OMICmAge,pending_fulltext,False,
+Anderson et al. (2026),PCPhenoAge,pending_fulltext,False,abstract says bare PhenoAge; not read as the PC variant
+Anderson et al. (2026),SystemsAge,pending_fulltext,False,"""systems-specific clocks"" is generic, not the SystemsAge clock"
+Bischoff-Ferrari et al. (2025),DunedinPACE,abstract,True,
+Bischoff-Ferrari et al. (2025),GrimAgeV2,abstract,True,written GrimAge2
+Borsky et al. (2025),PCGrimAge,pending_fulltext,False,abstract names DNAmGrimAge not PCGrimAge
+Carreras-Gallo et al. (2025),CausAge,pending_fulltext,False,
+Carreras-Gallo et al. (2025),DamAge,pending_fulltext,False,
+Chapnick et al. (2025),GrimAge,abstract,True,GrimAge acceleration -0.85y with CI
+Corley et al. (2025),CausAge,pending_fulltext,False,
+Corley et al. (2025),FitAge,pending_fulltext,False,
+Corley et al. (2026),DunedinPACE,abstract,True,
+Corley et al. (2026),PCGrimAge,abstract,True,
+Dawson et al. (2025),PhenoAge,abstract,True,
+Esteban-Cantos et al. (2021),PhenoAge,abstract,True,PhenoAge-EAA p<0.0001
+Fahy et al. (2019),PhenoAge,pending_fulltext,False,only GrimAge named in abstract
+Kou et al. (2025),DunedinPACE,abstract,True,
+Lei et al. (2022),GrimAge,abstract,True,
+Loh et al. (2023),GrimAge,abstract,True,accelerated GrimAge r=-0.50 p=0.02
+Marcelo-Calvo et al. (2026),PhenoAge,abstract,True,primary outcome p=0.627
+Minami et al. (2025),PhenoAge,abstract,True,
+Reading et al. (2025),GrimAge,pending_fulltext,False,abstract says only DNA methylation clocks
+Stanfield et al. (2026),SystemsAge,pending_fulltext,False,abstract names no clock at all
+Waziry et al. (2023),PhenoAge,abstract,True,named in a null result
+Ying et al. (2024),CausAge,pending_fulltext,False,abstract names DamAge and AdaptAge only
+Ying et al. (2024),DunedinPACE,pending_fulltext,False,

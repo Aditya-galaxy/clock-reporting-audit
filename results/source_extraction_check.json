@@ -1,0 +1,128 @@
+{
+  "n_corpus": 152,
+  "n_checkable": 11,
+  "significance_agreement": 1.0,
+  "rows": [
+    {
+      "study_ref": "Corley et al. (2026)",
+      "clock": "PCGrimAge",
+      "review_significant": "no",
+      "abstract_significant": "no",
+      "review_direction": "none",
+      "abstract_direction": "none",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "Over 24 months, PCGrimAge remained accelerated with no significant differences between treatment arms (P = .89)."
+    },
+    {
+      "study_ref": "Corley et al. (2026)",
+      "clock": "DunedinPACE",
+      "review_significant": "yes",
+      "abstract_significant": "yes",
+      "review_direction": "decrease",
+      "abstract_direction": "increase",
+      "agree_significance": true,
+      "agree_direction": false,
+      "sentence": "However, the median pace of aging by the DunedinPACE increased in the placebo arm (0.036, Q1, Q3 [-0.018, 0.10], P = .021) but not in the pitavastatin arm (0.001, Q1, Q3 [-0.031, 0.036], [P = .77]), treatment group diffe"
+    },
+    {
+      "study_ref": "Corley et al. (2025)",
+      "clock": "PCGrimAge",
+      "review_significant": "yes",
+      "abstract_significant": "yes",
+      "review_direction": "decrease",
+      "abstract_direction": "decrease",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "After adjustment for sex, BMI, hsCRP, and sCD163, semaglutide significantly decreased epigenetic aging: PCGrimAge (-3.1 years, P = 0.007), GrimAge V1 (-1.4 years, P = 0.02), GrimAge V2 (-2.3 years, P = 0.009), PhenoAge ("
+    },
+    {
+      "study_ref": "Corley et al. (2025)",
+      "clock": "PhenoAge",
+      "review_significant": "yes",
+      "abstract_significant": "yes",
+      "review_direction": "decrease",
+      "abstract_direction": "decrease",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "After adjustment for sex, BMI, hsCRP, and sCD163, semaglutide significantly decreased epigenetic aging: PCGrimAge (-3.1 years, P = 0.007), GrimAge V1 (-1.4 years, P = 0.02), GrimAge V2 (-2.3 years, P = 0.009), PhenoAge ("
+    },
+    {
+      "study_ref": "Corley et al. (2025)",
+      "clock": "DunedinPACE",
+      "review_significant": "yes",
+      "abstract_significant": "yes",
+      "review_direction": "decrease",
+      "abstract_direction": "decrease",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "After adjustment for sex, BMI, hsCRP, and sCD163, semaglutide significantly decreased epigenetic aging: PCGrimAge (-3.1 years, P = 0.007), GrimAge V1 (-1.4 years, P = 0.02), GrimAge V2 (-2.3 years, P = 0.009), PhenoAge ("
+    },
+    {
+      "study_ref": "Corley et al. (2025)",
+      "clock": "OMICmAge",
+      "review_significant": "yes",
+      "abstract_significant": "yes",
+      "review_direction": "decrease",
+      "abstract_direction": "decrease",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "Semaglutide also lowered the multi-omic OMICmAge clock (-2.2 years, P = 0.009) and the transposable element-focused RetroAge clock (-2.2 years, P = 0.030)."
+    },
+    {
+      "study_ref": "McGee et al. (2024)",
+      "clock": "InflammAge",
+      "review_significant": "no",
+      "abstract_significant": "no",
+      "review_direction": "none",
+      "abstract_direction": "none",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "DNA methylation was assessed in whole blood and saliva and used to derive epigenetic age using various clock algorithms.No difference between the epigenetic and chronological ages of participants was observed pre- and po"
+    },
+    {
+      "study_ref": "Katrinli et al. (2023)",
+      "clock": "GrimAge",
+      "review_significant": "no",
+      "abstract_significant": "no",
+      "review_direction": "none",
+      "abstract_direction": "none",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "There was no difference in GrimAge acceleration between combat trauma and non-trauma exposed controls."
+    },
+    {
+      "study_ref": "Loh et al. (2023)",
+      "clock": "PhenoAge",
+      "review_significant": "no",
+      "abstract_significant": "no",
+      "review_direction": "none",
+      "abstract_direction": "none",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "Accelerated GrimAge, accelerated PhenoAge, and DunedinPACE were stable from baseline to post-intervention."
+    },
+    {
+      "study_ref": "Loh et al. (2023)",
+      "clock": "GrimAge",
+      "review_significant": "no",
+      "abstract_significant": "no",
+      "review_direction": "none",
+      "abstract_direction": "none",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "Accelerated GrimAge, accelerated PhenoAge, and DunedinPACE were stable from baseline to post-intervention."
+    },
+    {
+      "study_ref": "Loh et al. (2023)",
+      "clock": "DunedinPACE",
+      "review_significant": "no",
+      "abstract_significant": "no",
+      "review_direction": "none",
+      "abstract_direction": "none",
+      "agree_significance": true,
+      "agree_direction": true,
+      "sentence": "Accelerated GrimAge, accelerated PhenoAge, and DunedinPACE were stable from baseline to post-intervention."
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+ "n": 41,
+ "n_changed": 4,
+ "coding": [
+  {
+   "study_ref": "Anderson et al. (2026)",
+   "pmid": "41929344",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Preprint"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Preprint']"
+  },
+  {
+   "study_ref": "Corley et al. (2026)",
+   "pmid": "40576558",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Yan et al. (2026)",
+   "pmid": "41556261",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Corley et al. (2025)",
+   "pmid": "40791720",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Preprint"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Preprint']"
+  },
+  {
+   "study_ref": "Dawson et al. (2025)",
+   "pmid": "41173838",
+   "publication_types": [
+    "<PublicationType UI=\"D017427\">Clinical Trial, Phase II",
+    "Journal Article"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D017427\">Clinical Trial, Phase II', 'Journal Article']"
+  },
+  {
+   "study_ref": "Reading et al. (2025)",
+   "pmid": "40386807",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Corley et al. (2024)",
+   "pmid": "37675817",
+   "publication_types": [
+    "<PublicationType UI=\"D016449\">Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016449\">Randomized Controlled Trial', 'Journal Article', 'Research Support, N.I.H., Extramural']"
+  },
+  {
+   "study_ref": "Esteban-Cantos et al. (2021)",
+   "pmid": "33794182",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Fahy et al. (2019)",
+   "pmid": "31496122",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Li et al. (2026)",
+   "pmid": "41803341",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Olaso-Gonzalez et al. (2026)",
+   "pmid": "41677077",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Van Damme et al. (2026)",
+   "pmid": "41547677",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Bischoff-Ferrari et al. (2025)",
+   "pmid": "39900648",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "other",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Carreras-Gallo et al. (2025)",
+   "pmid": "40096467",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Clinical Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "single_arm",
+   "design_final": "single_arm",
+   "basis": "authors say single-arm; NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Clinical Trial', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Chapnick et al. (2025)",
+   "pmid": "41256558",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Preprint"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Preprint']"
+  },
+  {
+   "study_ref": "Minami et al. (2025)",
+   "pmid": "40686203",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Ying et al. (2024)",
+   "pmid": "38243142",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Waziry et al. (2023)",
+   "pmid": "37118425",
+   "publication_types": [
+    "<PublicationType UI=\"D016449\">Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016449\">Randomized Controlled Trial', 'Journal Article', 'Research Support, N.I.H., Extramural', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Fiorito et al. (2021)",
+   "pmid": "34535961",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Borsky et al. (2025)",
+   "pmid": "40592961",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Merrill et al. (2024)",
+   "pmid": "39073812",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Neytchev et al. (2024)",
+   "pmid": "37827529",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Clement et al. (2022)",
+   "pmid": "36052758",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Alkema et al. (2026)",
+   "pmid": "42027147",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Marcelo-Calvo et al. (2026)",
+   "pmid": "42023167",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Robinson et al. (2026)",
+   "pmid": "41717034",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Stanfield et al. (2026)",
+   "pmid": "41985884",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Kou et al. (2025)",
+   "pmid": "40922554",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "other",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Ndhlovu et al. (2025)",
+   "pmid": "40810569",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Weber et al. (2025)",
+   "pmid": "40167560",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Lee et al. (2024)",
+   "pmid": "38393697",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "McGee et al. (2024)",
+   "pmid": "38528176",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Michels and Binder (2024)",
+   "pmid": "38096372",
+   "publication_types": [
+    "<PublicationType UI=\"D016449\">Randomized Controlled Trial",
+    "Journal Article"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016449\">Randomized Controlled Trial', 'Journal Article']"
+  },
+  {
+   "study_ref": "Orr et al. (2024)",
+   "pmid": "37994989",
+   "publication_types": [
+    "<PublicationType UI=\"D016449\">Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016449\">Randomized Controlled Trial', 'Journal Article', 'Research Support, N.I.H., Extramural']"
+  },
+  {
+   "study_ref": "Perlmutter et al. (2024)",
+   "pmid": "39628466",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article']"
+  },
+  {
+   "study_ref": "Katrinli et al. (2023)",
+   "pmid": "36725867",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Loh et al. (2023)",
+   "pmid": "37254221",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "design_keyword": "single_arm",
+   "design_final": "single_arm",
+   "basis": "authors say single-arm; NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Yaskolka Meir et al. (2023)",
+   "pmid": "37743489",
+   "publication_types": [
+    "<PublicationType UI=\"D016449\">Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016449\">Randomized Controlled Trial', 'Journal Article', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Lei et al. (2022)",
+   "pmid": "34389984",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "NLM: ['Randomized Controlled Trial']"
+  },
+  {
+   "study_ref": "Nwanaji-Enwerem et al. (2021)",
+   "pmid": "34920739",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "rct",
+   "design_final": "rct",
+   "basis": "keyword fallback (rct); NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Research Support, N.I.H., Extramural', \"Research Support, Non-U.S. Gov't\"]"
+  },
+  {
+   "study_ref": "Petersen et al. (2021)",
+   "pmid": "33653394",
+   "publication_types": [
+    "<PublicationType UI=\"D016428\">Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "design_keyword": "other",
+   "design_final": "other",
+   "basis": "keyword fallback (other); NLM types ['<PublicationType UI=\"D016428\">Journal Article', 'Research Support, N.I.H., Extramural', \"Research Support, Non-U.S. Gov't\"]"
+  }
+ ]
+}
