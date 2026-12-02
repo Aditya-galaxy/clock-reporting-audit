@@ -1,0 +1,22 @@
+{
+  "source": "Sehgal et al., Nature Medicine 2026",
+  "pmid": "42629466",
+  "pmc": "PMC13577923",
+  "doi": "10.1038/s41591-026-04562-9",
+  "note": "fetched from the publisher static host; PMC serves these behind a JavaScript cookie challenge",
+  "base_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04562-9/MediaObjects",
+  "files": [
+    {
+      "remote": "41591_2026_4562_MOESM4_ESM.xlsx",
+      "local": "supp_table_01_datasets_and_biomarker_catalog.xlsx",
+      "bytes": 229830,
+      "sha256": "42895487bf17a9fdd15188f0a04e3487b935c2ad05dcf65059f8541e5a07c51a"
+    },
+    {
+      "remote": "41591_2026_4562_MOESM7_ESM.xlsx",
+      "local": "supp_table_04_intervention_by_biomarker_responses.xlsx",
+      "bytes": 10163,
+      "sha256": "0b5d72179833be05337938899f4b1e09d1123b8009477cfc3832467a37e0ef07"
+    }
+  ]
+}

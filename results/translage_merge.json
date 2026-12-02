@@ -1,0 +1,117 @@
+{
+  "n_rows": 816,
+  "n_arms": 51,
+  "n_clocks": 16,
+  "overlapping_pmids": [
+    "36052758",
+    "37675817",
+    "37743489",
+    "38393697",
+    "39628466",
+    "40096467",
+    "41173838"
+  ],
+  "new_pmids": [
+    "24763279",
+    "25710379",
+    "26568774",
+    "28450971",
+    "30499755",
+    "35013499",
+    "35576644",
+    "36046788",
+    "36153599",
+    "37496025",
+    "37630778",
+    "39069614",
+    "39873920"
+  ],
+  "arms_without_publication": [
+    "AC11 Supplement",
+    "ART Therapy",
+    "Botanical Supplement",
+    "Diet + Exercise",
+    "Follistatin Gene Therapy",
+    "HBOT",
+    "HBOT - High Pressure",
+    "HBOT - Mild Pressure",
+    "HBT",
+    "HBT - High Pressure",
+    "HBT - Mild Pressure",
+    "Lacta Supplement",
+    "Lavendar Oil Supplement",
+    "Low Carb Diet",
+    "Low Carb Diet + Exercise",
+    "Low Carb Diet + no Exercise",
+    "Low Fat Diet",
+    "Low Fat Diet + Exercise",
+    "Low Fat Diet + no Exercise",
+    "Semaglutide"
+  ],
+  "clock_response_rates": {
+    "DNAmEMRAge": {
+      "measured": 51,
+      "moved": 16
+    },
+    "DunedinPACE": {
+      "measured": 51,
+      "moved": 17
+    },
+    "DunedinPoAm": {
+      "measured": 51,
+      "moved": 13
+    },
+    "GrimAge": {
+      "measured": 51,
+      "moved": 11
+    },
+    "GrimAgeV2": {
+      "measured": 51,
+      "moved": 13
+    },
+    "Hannum": {
+      "measured": 51,
+      "moved": 9
+    },
+    "Horvath": {
+      "measured": 51,
+      "moved": 3
+    },
+    "OMICmAge": {
+      "measured": 51,
+      "moved": 12
+    },
+    "PCGrimAge": {
+      "measured": 51,
+      "moved": 11
+    },
+    "PCHannum": {
+      "measured": 51,
+      "moved": 10
+    },
+    "PCHorvath": {
+      "measured": 51,
+      "moved": 9
+    },
+    "PCPhenoAge": {
+      "measured": 51,
+      "moved": 9
+    },
+    "PCSkinBlood": {
+      "measured": 51,
+      "moved": 9
+    },
+    "PhenoAge": {
+      "measured": 51,
+      "moved": 6
+    },
+    "SkinBlood": {
+      "measured": 51,
+      "moved": 4
+    },
+    "SystemsAge": {
+      "measured": 51,
+      "moved": 13
+    }
+  }
+}

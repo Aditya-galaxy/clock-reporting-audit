@@ -92,7 +92,56 @@ different measurements and stay distinct.
 Two of the three corrected rows are significant, so the error ran against this audit's own
 hypothesis and the published figure was conservative.
 
-## 5. What would overturn this
+## 5. A second corpus, with the outcome measured independently of the paper
+
+The limitation stated in section 4, that `significant` is someone else's reading of the papers
+being audited, is answered by a second source rather than argued away.
+
+Sehgal et al. (*Nat Med* 2026, PMID 42629466, PMC13577923) state that they "calculate a
+consistent set of 16 prominent epigenetic clocks for each study" across 51 longitudinal
+interventional studies. Their results are a uniform re-analysis of the data, not an extraction of
+what any paper said. That gives the classical outcome-reporting-bias design of Chan et al.
+(2004): what was there, against what was said.
+
+| | Corpus 1, Johnson and Sinclair | Corpus 2, TranslAGE |
+|---|---|---|
+| measured | what the reviewers recorded each paper ran | all 16 clocks, computed for every study |
+| significant | the papers' own claims, as read by reviewers | uniform re-analysis, independent of the papers |
+| prominent | title and abstract, extracted here | title and abstract, extracted here |
+
+816 rows over 51 arms. 20 arms are private datasets with no publication and cannot be coded for
+prominence; 20 publications remain, 7 of them already in corpus 1 and 13 new.
+
+**The direction replicates, and much more weakly.**
+
+|  | reached abstract | did not |
+|---|---|---|
+| moved in the re-analysis | 9 | 69 |
+| did not move | 6 | 236 |
+
+12% of clocks that moved reach the abstract, against 2% of those that did not; raw odds ratio
+5.13. Conditioning on the publication, only five papers carry information, and the within-paper
+estimate is **Mantel-Haenszel OR 2.3, 9 observed against 5.9 expected, exact permutation
+p = 0.046**.
+
+**Why it is weaker, and why that is expected rather than disappointing.** The two corpora do not
+share a denominator. Corpus 1 counts clocks a paper actually ran, so a null-and-unreported row is
+a clock the authors computed and did not emphasise. Corpus 2 counts clocks TranslAGE could
+compute from the data, most of which the original authors never ran at all. A paper cannot
+selectively report a clock it never computed, so most of corpus 2's null-and-absent rows are
+non-measurement rather than selective reporting. That dilutes the contrast heavily and makes the
+TranslAGE estimate a **lower bound**, not a competing estimate.
+
+The two results should therefore be read as answering different questions. Corpus 1: among the
+clocks a paper ran, does emphasis depend on the result? Corpus 2: among the clocks the data could
+have spoken to, does mention depend on the result? Both say yes; the first is far better powered
+for the first question.
+
+**What corpus 2 removes from the limitations list.** The outcome variable no longer depends on a
+reading of the audited papers, and the measured-clock denominator is complete by construction, so
+the "floor" caveat in section 3 does not apply to it.
+
+## 6. What would overturn this
 
 - **The outcome variable is someone else's reading.** `significant` comes from Johnson and
   Sinclair, not from the papers directly. Where an abstract states a direction or p-value for a

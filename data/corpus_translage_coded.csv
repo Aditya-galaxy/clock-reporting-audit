@@ -1,0 +1,321 @@
+pmid,clock,clock_generation,significant,n_arms,arms,prominence,abstract_result_sentence,prominence_evidence,prominent,sig
+24763279,DNAmEMRAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,DunedinPACE,pace,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,DunedinPoAm,pace,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,GrimAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,GrimAgeV2,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,Hannum,gen1,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,Horvath,gen1,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,OMICmAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,PCGrimAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,PCHannum,gen1,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,PCHorvath,gen1,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,PCPhenoAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,PCSkinBlood,gen1,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,PhenoAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,SkinBlood,gen1,no,1,MOFs,not_in_abstract,False,,0,0
+24763279,SystemsAge,gen2,no,1,MOFs,not_in_abstract,False,,0,0
+25710379,DNAmEMRAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,DunedinPACE,pace,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,DunedinPoAm,pace,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,GrimAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,GrimAgeV2,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,Hannum,gen1,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,Horvath,gen1,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,OMICmAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,PCGrimAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,PCHannum,gen1,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,PCHorvath,gen1,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,PCPhenoAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,PCSkinBlood,gen1,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,PhenoAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+25710379,SkinBlood,gen1,yes,1,Gastric Bypass,not_in_abstract,False,,0,1
+25710379,SystemsAge,gen2,no,1,Gastric Bypass,not_in_abstract,False,,0,0
+26568774,DNAmEMRAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,DunedinPACE,pace,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,DunedinPoAm,pace,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,GrimAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,GrimAgeV2,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,Hannum,gen1,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,Horvath,gen1,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,OMICmAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,PCGrimAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,PCHannum,gen1,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,PCHorvath,gen1,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,PCPhenoAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,PCSkinBlood,gen1,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,PhenoAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,SkinBlood,gen1,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+26568774,SystemsAge,gen2,no,1,Vitamin B12 + Folate,not_in_abstract,False,,0,0
+28450971,DNAmEMRAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,DunedinPACE,pace,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,DunedinPoAm,pace,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,GrimAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,GrimAgeV2,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,Hannum,gen1,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,Horvath,gen1,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,OMICmAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,PCGrimAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,PCHannum,gen1,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,PCHorvath,gen1,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,PCPhenoAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,PCSkinBlood,gen1,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,PhenoAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,SkinBlood,gen1,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+28450971,SystemsAge,gen2,no,1,Omega-3 FAs,not_in_abstract,False,,0,0
+30499755,DNAmEMRAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,DunedinPACE,pace,no,1,Folate,not_in_abstract,False,,0,0
+30499755,DunedinPoAm,pace,no,1,Folate,not_in_abstract,False,,0,0
+30499755,GrimAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,GrimAgeV2,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,Hannum,gen1,no,1,Folate,not_in_abstract,False,,0,0
+30499755,Horvath,gen1,no,1,Folate,not_in_abstract,False,,0,0
+30499755,OMICmAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,PCGrimAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,PCHannum,gen1,no,1,Folate,not_in_abstract,False,,0,0
+30499755,PCHorvath,gen1,no,1,Folate,not_in_abstract,False,,0,0
+30499755,PCPhenoAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,PCSkinBlood,gen1,no,1,Folate,not_in_abstract,False,,0,0
+30499755,PhenoAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+30499755,SkinBlood,gen1,no,1,Folate,not_in_abstract,False,,0,0
+30499755,SystemsAge,gen2,no,1,Folate,not_in_abstract,False,,0,0
+35013499,DNAmEMRAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,DunedinPACE,pace,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,DunedinPoAm,pace,yes,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,1
+35013499,GrimAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,GrimAgeV2,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,Hannum,gen1,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,Horvath,gen1,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,OMICmAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,PCGrimAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,PCHannum,gen1,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,PCHorvath,gen1,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,PCPhenoAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,PCSkinBlood,gen1,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,PhenoAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,SkinBlood,gen1,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35013499,SystemsAge,gen2,no,2,Kidney Dialysis; Kidney Transplant,not_in_abstract,False,,0,0
+35576644,DNAmEMRAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,DunedinPACE,pace,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,DunedinPoAm,pace,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,GrimAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,GrimAgeV2,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,Hannum,gen1,no,1,Anti-TNF therapy 2,not_in_abstract,False,,0,0
+35576644,Horvath,gen1,no,1,Anti-TNF therapy 2,not_in_abstract,False,,0,0
+35576644,OMICmAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,PCGrimAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,PCHannum,gen1,no,1,Anti-TNF therapy 2,not_in_abstract,False,,0,0
+35576644,PCHorvath,gen1,no,1,Anti-TNF therapy 2,not_in_abstract,False,,0,0
+35576644,PCPhenoAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,PCSkinBlood,gen1,no,1,Anti-TNF therapy 2,not_in_abstract,False,,0,0
+35576644,PhenoAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+35576644,SkinBlood,gen1,no,1,Anti-TNF therapy 2,not_in_abstract,False,,0,0
+35576644,SystemsAge,gen2,yes,1,Anti-TNF therapy 2,not_in_abstract,False,,0,1
+36046788,DNAmEMRAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,DunedinPACE,pace,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,DunedinPoAm,pace,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,GrimAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,GrimAgeV2,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,Hannum,gen1,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,Horvath,gen1,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,OMICmAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,PCGrimAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,PCHannum,gen1,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,PCHorvath,gen1,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,PCPhenoAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,PCSkinBlood,gen1,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,PhenoAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,SkinBlood,gen1,no,1,Exercise,not_in_abstract,False,,0,0
+36046788,SystemsAge,gen2,no,1,Exercise,not_in_abstract,False,,0,0
+36052758,DNAmEMRAge,gen2,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,DunedinPACE,pace,yes,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,1
+36052758,DunedinPoAm,pace,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,GrimAge,gen2,yes,1,Umbilical Cord Blood Transfusion,title,True,title,1,1
+36052758,GrimAgeV2,gen2,yes,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,1
+36052758,Hannum,gen1,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,Horvath,gen1,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,OMICmAge,gen2,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,PCGrimAge,gen2,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,PCHannum,gen1,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,PCHorvath,gen1,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,PCPhenoAge,gen2,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,PCSkinBlood,gen1,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,PhenoAge,gen2,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,SkinBlood,gen1,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36052758,SystemsAge,gen2,no,1,Umbilical Cord Blood Transfusion,not_in_abstract,False,,0,0
+36153599,DNAmEMRAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,DunedinPACE,pace,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,DunedinPoAm,pace,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,GrimAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,GrimAgeV2,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,Hannum,gen1,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,Horvath,gen1,no,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,0
+36153599,OMICmAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,PCGrimAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,PCHannum,gen1,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,PCHorvath,gen1,no,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,0
+36153599,PCPhenoAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,PCSkinBlood,gen1,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,PhenoAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,SkinBlood,gen1,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+36153599,SystemsAge,gen2,yes,2,Anti-TNF therapy 1a; Anti-TNF therapy 1b,not_in_abstract,False,,0,1
+37496025,DNAmEMRAge,gen2,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,DunedinPACE,pace,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,DunedinPoAm,pace,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,GrimAge,gen2,yes,1,Smoking Cessation,not_in_abstract,False,,0,1
+37496025,GrimAgeV2,gen2,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,Hannum,gen1,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,Horvath,gen1,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,OMICmAge,gen2,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,PCGrimAge,gen2,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,PCHannum,gen1,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,PCHorvath,gen1,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,PCPhenoAge,gen2,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,PCSkinBlood,gen1,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,PhenoAge,gen2,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,SkinBlood,gen1,no,1,Smoking Cessation,not_in_abstract,False,,0,0
+37496025,SystemsAge,gen2,yes,1,Smoking Cessation,not_in_abstract,False,,0,1
+37630778,DNAmEMRAge,gen2,yes,1,CR / IMF,not_in_abstract,False,,0,1
+37630778,DunedinPACE,pace,yes,1,CR / IMF,not_in_abstract,False,,0,1
+37630778,DunedinPoAm,pace,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,GrimAge,gen2,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,GrimAgeV2,gen2,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,Hannum,gen1,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,Horvath,gen1,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,OMICmAge,gen2,yes,1,CR / IMF,not_in_abstract,False,,0,1
+37630778,PCGrimAge,gen2,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,PCHannum,gen1,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,PCHorvath,gen1,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,PCPhenoAge,gen2,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,PCSkinBlood,gen1,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,PhenoAge,gen2,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,SkinBlood,gen1,no,1,CR / IMF,not_in_abstract,False,,0,0
+37630778,SystemsAge,gen2,no,1,CR / IMF,not_in_abstract,False,,0,0
+37675817,DNAmEMRAge,gen2,yes,1,Metformin,not_in_abstract,False,,0,1
+37675817,DunedinPACE,pace,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,DunedinPoAm,pace,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,GrimAge,gen2,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,GrimAgeV2,gen2,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,Hannum,gen1,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,Horvath,gen1,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,OMICmAge,gen2,yes,1,Metformin,not_in_abstract,False,,0,1
+37675817,PCGrimAge,gen2,yes,1,Metformin,abstract,True,"In a small 24-week clinical trial that randomized participants to receive either adjunctive metformin or observation, we observed significantly decreased PCPhenoAge and PCGrimAge estimates of monocytes from only participants in the metformin arm by a mean decrease of 3.53 and 1.84&#x2009;years from ",1,1
+37675817,PCHannum,gen1,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,PCHorvath,gen1,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,PCPhenoAge,gen2,yes,1,Metformin,abstract,True,"In a small 24-week clinical trial that randomized participants to receive either adjunctive metformin or observation, we observed significantly decreased PCPhenoAge and PCGrimAge estimates of monocytes from only participants in the metformin arm by a mean decrease of 3.53 and 1.84&#x2009;years from ",1,1
+37675817,PCSkinBlood,gen1,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,PhenoAge,gen2,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,SkinBlood,gen1,no,1,Metformin,not_in_abstract,False,,0,0
+37675817,SystemsAge,gen2,yes,1,Metformin,not_in_abstract,False,,0,1
+37743489,DNAmEMRAge,gen2,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,DunedinPACE,pace,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,abstract,True,"METHODS: We calculated different biological aging epigenetic clocks of different generations (Horvath2013, Hannum2013, Li2018, Horvath skin and blood2018, PhenoAge2018, PCGrimAge2022), their corresponding age and intrinsic age accelerations, and DunedinPACE, all based on DNA methylation (Illumina EP",1,1
+37743489,DunedinPoAm,pace,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,GrimAge,gen2,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,GrimAgeV2,gen2,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,Hannum,gen1,no,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,abstract,True,"METHODS: We calculated different biological aging epigenetic clocks of different generations (Horvath2013, Hannum2013, Li2018, Horvath skin and blood2018, PhenoAge2018, PCGrimAge2022), their corresponding age and intrinsic age accelerations, and DunedinPACE, all based on DNA methylation (Illumina EP",1,0
+37743489,Horvath,gen1,no,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,abstract,True,"METHODS: We calculated different biological aging epigenetic clocks of different generations (Horvath2013, Hannum2013, Li2018, Horvath skin and blood2018, PhenoAge2018, PCGrimAge2022), their corresponding age and intrinsic age accelerations, and DunedinPACE, all based on DNA methylation (Illumina EP",1,0
+37743489,OMICmAge,gen2,no,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,0
+37743489,PCGrimAge,gen2,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,abstract,True,"METHODS: We calculated different biological aging epigenetic clocks of different generations (Horvath2013, Hannum2013, Li2018, Horvath skin and blood2018, PhenoAge2018, PCGrimAge2022), their corresponding age and intrinsic age accelerations, and DunedinPACE, all based on DNA methylation (Illumina EP",1,1
+37743489,PCHannum,gen1,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,PCHorvath,gen1,no,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,0
+37743489,PCPhenoAge,gen2,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,PCSkinBlood,gen1,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+37743489,PhenoAge,gen2,no,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,abstract,True,"METHODS: We calculated different biological aging epigenetic clocks of different generations (Horvath2013, Hannum2013, Li2018, Horvath skin and blood2018, PhenoAge2018, PCGrimAge2022), their corresponding age and intrinsic age accelerations, and DunedinPACE, all based on DNA methylation (Illumina EP",1,0
+37743489,SkinBlood,gen1,no,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,abstract,True,"METHODS: We calculated different biological aging epigenetic clocks of different generations (Horvath2013, Hannum2013, Li2018, Horvath skin and blood2018, PhenoAge2018, PCGrimAge2022), their corresponding age and intrinsic age accelerations, and DunedinPACE, all based on DNA methylation (Illumina EP",1,0
+37743489,SystemsAge,gen2,yes,3,Green Mediterranean Diet; Healthy Guidelines Diet; Mediterranean Diet 1,not_in_abstract,False,,0,1
+38393697,DNAmEMRAge,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,DunedinPACE,pace,no,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,0
+38393697,DunedinPoAm,pace,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,GrimAge,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,GrimAgeV2,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,Hannum,gen1,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,Horvath,gen1,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,OMICmAge,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,PCGrimAge,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,PCHannum,gen1,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,PCHorvath,gen1,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,PCPhenoAge,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,PCSkinBlood,gen1,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+38393697,PhenoAge,gen2,no,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,0
+38393697,SkinBlood,gen1,no,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,0
+38393697,SystemsAge,gen2,yes,5,DQ + DQF Senolytics; DQ Senolytics 1; DQ Senolytics 2; DQ Senolytics 3; DQF Senolytics,not_in_abstract,False,,0,1
+39069614,DNAmEMRAge,gen2,yes,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,1
+39069614,DunedinPACE,pace,yes,2,Omnivore Diet; Vegan Diet,abstract,True,"Various measures of epigenetic age acceleration (PC GrimAge, PC PhenoAge, DunedinPACE) were assessed, along with system-specific effects (Inflammation, Heart, Hormone, Liver, and Metabolic).",1,1
+39069614,DunedinPoAm,pace,yes,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,1
+39069614,GrimAge,gen2,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,GrimAgeV2,gen2,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,Hannum,gen1,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,Horvath,gen1,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,OMICmAge,gen2,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,PCGrimAge,gen2,no,2,Omnivore Diet; Vegan Diet,abstract,True,"Various measures of epigenetic age acceleration (PC GrimAge, PC PhenoAge, DunedinPACE) were assessed, along with system-specific effects (Inflammation, Heart, Hormone, Liver, and Metabolic).",1,0
+39069614,PCHannum,gen1,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,PCHorvath,gen1,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,PCPhenoAge,gen2,no,2,Omnivore Diet; Vegan Diet,abstract,True,"Various measures of epigenetic age acceleration (PC GrimAge, PC PhenoAge, DunedinPACE) were assessed, along with system-specific effects (Inflammation, Heart, Hormone, Liver, and Metabolic).",1,0
+39069614,PCSkinBlood,gen1,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,PhenoAge,gen2,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,SkinBlood,gen1,no,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,0
+39069614,SystemsAge,gen2,yes,2,Omnivore Diet; Vegan Diet,not_in_abstract,False,,0,1
+39628466,DNAmEMRAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,DunedinPACE,pace,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,DunedinPoAm,pace,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,GrimAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,GrimAgeV2,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,Hannum,gen1,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,Horvath,gen1,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,OMICmAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,PCGrimAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,PCHannum,gen1,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,PCHorvath,gen1,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,PCPhenoAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,PCSkinBlood,gen1,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,PhenoAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,SkinBlood,gen1,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39628466,SystemsAge,gen2,no,1,Buckwheat Extract Supplement,not_in_abstract,False,,0,0
+39873920,DNAmEMRAge,gen2,yes,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,1
+39873920,DunedinPACE,pace,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,DunedinPoAm,pace,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,GrimAge,gen2,yes,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,1
+39873920,GrimAgeV2,gen2,yes,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,1
+39873920,Hannum,gen1,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,Horvath,gen1,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,OMICmAge,gen2,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,PCGrimAge,gen2,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,PCHannum,gen1,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,PCHorvath,gen1,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,PCPhenoAge,gen2,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,PCSkinBlood,gen1,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,PhenoAge,gen2,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,SkinBlood,gen1,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+39873920,SystemsAge,gen2,no,2,Rapamycin dose 1; Rapamycin dose 3,not_in_abstract,False,,0,0
+40096467,DNAmEMRAge,gen2,yes,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,1
+40096467,DunedinPACE,pace,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,DunedinPoAm,pace,yes,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,1
+40096467,GrimAge,gen2,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,GrimAgeV2,gen2,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,Hannum,gen1,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,Horvath,gen1,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,OMICmAge,gen2,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,PCGrimAge,gen2,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,PCHannum,gen1,yes,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,1
+40096467,PCHorvath,gen1,yes,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,1
+40096467,PCPhenoAge,gen2,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,PCSkinBlood,gen1,yes,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,1
+40096467,PhenoAge,gen2,yes,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,1
+40096467,SkinBlood,gen1,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+40096467,SystemsAge,gen2,no,2,SRW supplement 1; SRW supplement 2,not_in_abstract,False,,0,0
+41173838,DNAmEMRAge,gen2,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,DunedinPACE,pace,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,DunedinPoAm,pace,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,GrimAge,gen2,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,GrimAgeV2,gen2,yes,1,Ketamine,abstract,True,"We observed a reduction in epigenetic age in the OMICmAge, GrimAge V2, and PhenoAge biomarkers.",1,1
+41173838,Hannum,gen1,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,Horvath,gen1,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,OMICmAge,gen2,yes,1,Ketamine,abstract,True,"We observed a reduction in epigenetic age in the OMICmAge, GrimAge V2, and PhenoAge biomarkers.",1,1
+41173838,PCGrimAge,gen2,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,PCHannum,gen1,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,PCHorvath,gen1,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,PCPhenoAge,gen2,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,PCSkinBlood,gen1,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,PhenoAge,gen2,yes,1,Ketamine,abstract,True,"We observed a reduction in epigenetic age in the OMICmAge, GrimAge V2, and PhenoAge biomarkers.",1,1
+41173838,SkinBlood,gen1,no,1,Ketamine,not_in_abstract,False,,0,0
+41173838,SystemsAge,gen2,no,1,Ketamine,not_in_abstract,False,,0,0
