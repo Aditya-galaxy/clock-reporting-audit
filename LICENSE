@@ -1,0 +1,52 @@
+Copyright (c) 2026 Aditya Kumar
+
+CODE (everything under scripts/, reproduce.sh, pyproject.toml): MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+WRITING AND DERIVED DATA (protocol/, data/codebook.md, results/, and the corpus tables produced
+by this work): Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+---
+
+THIRD-PARTY MATERIAL REDISTRIBUTED HERE
+
+Two source articles are redistributed in part. Both are open access under CC BY 4.0, which
+permits redistribution and adaptation with attribution. Their content remains the copyright of
+their authors and is used here under that licence, not under the licences above.
+
+1. data/sources/johnson_sinclair_tables.json
+   Parsed from the four study tables of:
+   Johnson and Sinclair, Frontiers in Genetics (2026), doi 10.3389/fgene.2026.1836446
+   Licensed CC BY 4.0 by the authors.
+
+2. data/sources/translage/supp_table_01_datasets_and_biomarker_catalog.xlsx
+   data/sources/translage/supp_table_04_intervention_by_biomarker_responses.xlsx
+   Supplementary Tables 1 and 4, redistributed unmodified, of:
+   Sehgal et al., "Responsiveness of epigenetic aging biomarkers to longevity interventions in
+   humans", Nature Medicine (2026), doi 10.1038/s41591-026-04562-9, PMID 42629466, PMC13577923
+   Licensed CC BY 4.0 by the authors.
+
+3. data/sources/abstracts.json, data/sources/translage/abstracts.json
+   Titles and abstracts retrieved from PubMed. Copyright in each abstract remains with its
+   publisher or authors. They are held here as the evidence base for a reproducible coding pass
+   and are individually retrievable from PubMed by the PMIDs recorded alongside them.
+
+Changes made to the redistributed material are recorded in the commit history and in the scripts
+that produced each derived file, as CC BY 4.0 requires.

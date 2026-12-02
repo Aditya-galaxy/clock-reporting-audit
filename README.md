@@ -35,6 +35,17 @@ Known errors found and corrected during the work are listed in
 [results/FINDINGS.md](results/FINDINGS.md), including one that moved the primary estimate against
 this study's own hypothesis.
 
+## Licence and sources
+
+Code is MIT, the writing and derived data are CC BY 4.0, and both source corpora are
+redistributed under their own CC BY 4.0 licences with attribution. See [LICENSE](LICENSE), which
+names what came from where.
+
+| Source | Licence |
+|---|---|
+| Johnson and Sinclair, *Front Genet* 2026, doi 10.3389/fgene.2026.1836446 | CC BY 4.0 |
+| Sehgal et al., *Nat Med* 2026, doi 10.1038/s41591-026-04562-9 | CC BY 4.0 |
+
 ## Design and terminology
 
 **Design.** Meta-epidemiological study: the unit of analysis is a published study, and the
