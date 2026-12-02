@@ -7,6 +7,34 @@ When a trial measures five epigenetic clocks and reports that an intervention sl
 many clocks did it measure, how many reached the abstract, and does a clock's chance of reaching
 the abstract depend on whether it moved?
 
+## Status, and what to distrust
+
+**Complete:** the pre-registered primary analysis, on two independent corpora covering about 54
+publications. **Not complete:** the prominence tiers below the abstract, which need all the full
+papers read.
+
+Read these before the results.
+
+- **Coding is by one person.** A random 20% was double-coded with kappa 1.00 for both prominence
+  and the result-sentence flag, which is what the protocol pre-registered. But the same person
+  wrote the matcher and the hand codes, so that figure is regex-against-reader, not inter-rater
+  reliability. An independent coder would be worth more than it.
+- **The prominence coding is mechanical, and that is the point.** Every code is re-derivable from
+  PubMed by `reproduce.sh`. Disagree with a call and you can find it, change the rule and re-run
+  the whole analysis. That is offered in place of trust.
+- **The second corpus is a lower bound, not a replication.** TranslAGE's denominator counts clocks
+  it could compute from the data, most of which the original authors never ran, and a paper cannot
+  selectively report a clock it never computed. Its weaker estimate is expected, not contradictory.
+- **Emphasis is not intent.** Reporting the clock that moved is ordinary scientific communication.
+  Nothing here is a claim about any author's conduct, and the finding is about what the literature
+  looks like in aggregate.
+- **The first corpus's measured-clock count is a floor**, because its source review tabulates
+  next-generation clocks only. This biases the primary estimate toward the null.
+
+Known errors found and corrected during the work are listed in
+[results/FINDINGS.md](results/FINDINGS.md), including one that moved the primary estimate against
+this study's own hypothesis.
+
 ## Design and terminology
 
 **Design.** Meta-epidemiological study: the unit of analysis is a published study, and the
