@@ -1,6 +1,6 @@
 # Findings, title and abstract tier
 
-Status: the pre-registered primary analysis is complete. The finer prominence tiers
+Status: the pre-specified primary analysis is complete. The finer prominence tiers
 (results text, table, supplement, measured-but-unreported) are not, and need the full papers.
 
 Corpus: 152 clock results, 43 arms, 41 studies, from Johnson and Sinclair (Front Genet 2026),
@@ -26,7 +26,7 @@ A clock result is far likelier to reach a paper's title or abstract when it is s
 - Raw odds ratio 6.83. Pre-specified model, logit with study-clustered robust errors:
   **OR 6.35, 95% CI [2.76, 14.63], p = 1.4e-5**.
 
-The pre-registered condition for a null was an odds ratio of 1. The interval excludes it.
+The pre-specified condition for a null was an odds ratio of 1. The interval excludes it.
 
 The odds ratio was independently recomputed by a hand-rolled Newton-Raphson logit, agreeing with
 statsmodels to four decimals (6.3491).
