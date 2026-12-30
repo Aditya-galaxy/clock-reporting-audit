@@ -40,7 +40,7 @@ def main():
     print(f"\nPRE-SPECIFIED PRIMARY: {res['method']}")
     print(f"  OR {res['odds_ratio']:.2f} "
           f"[{res['ci'][0]:.2f}, {res['ci'][1]:.2f}], p = {res['pval']:.2e}")
-    print("  pre-registered null was OR = 1; the interval "
+    print("  pre-specified null was OR = 1; the interval "
           + ("includes" if res["ci"][0] <= 1 <= res["ci"][1] else "excludes") + " it")
 
     sec = analyse.secondary(df)

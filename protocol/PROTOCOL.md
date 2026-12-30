@@ -3,6 +3,24 @@
 **A meta-epidemiological study of selective outcome reporting in epigenetic ageing intervention
 trials. Pre-registered protocol, written before any data extraction.**
 
+> **Correction, 30 December 2026.** Two errors in the text below are left in place rather than
+> edited, because this file is the pre-extraction artifact and rewriting it would destroy the only
+> evidence for the ordering it is meant to establish.
+> 1. "Pre-registered" is wrong. The protocol was committed to git on 1 December 2026 before
+>    extraction began, but it was never lodged with a registry. "Pre-specified" is what is true,
+>    and that is the wording used in the README and FINDINGS.
+> 2. The ORBIT citation below gives *BMJ* 2019. PMID 30266736 is *BMJ* 2018;362:k3802. The README
+>    has the correct year.
+>
+> One substantive edit was made to this file after the first results existed, at commit `7b4944a`
+> on 1 December at 16:59, which is 50 minutes after the first odds ratio was written to disk. It
+> added the design label, the ORB framing, and a paragraph noting that this is the weaker of the
+> two contrasts. No outcome, model, covariate, subgroup or threshold was changed; `git diff
+> 0893058 e180fc7 -- scripts/analyse.py` shows the analysis script is lint-only different from the
+> pre-extraction commit. The estimand statement and the PRISMA reference added in that same commit
+> went into the README, not here, and were therefore also written after the primary result was
+> known.
+
 **Design.** Meta-epidemiological study. The unit of analysis is a published study; the outcome is
 a property of its reporting, not of the intervention it tested.
 

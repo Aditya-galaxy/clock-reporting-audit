@@ -1,6 +1,6 @@
 """Check an extraction table against the codebook before any analysis touches it.
 
-A pre-registered analysis is worth nothing if the data it runs on is malformed, so this runs
+A pre-specified analysis is worth nothing if the data it runs on is malformed, so this runs
 first and refuses to pass anything it cannot verify. It checks allowed values, required columns,
 the study x clock uniqueness that the schema depends on, and the internal consistency rules that a
 tired coder gets wrong: an unreported clock cannot carry a p-value, a significant result cannot

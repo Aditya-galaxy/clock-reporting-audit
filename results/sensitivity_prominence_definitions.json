@@ -9,10 +9,11 @@
     "n_finite_bootstrap": 3524,
     "n_bootstrap": 4000,
     "bootstrap_ci": [
-      8.397548802129547,
-      77.19142857142855
+      8.630541871921181,
+      null
     ],
-    "status": "ok",
+    "bootstrap_ci_upper_unbounded": true,
+    "status": "upper limit unbounded: 476 of 4000 resamples (11.9%) gave an infinite odds ratio, which is more than the 2.5% the upper tail allows",
     "definition": "named in title or abstract",
     "n_rows_prominent_in_corpus": 70
   },
@@ -26,10 +27,11 @@
     "n_finite_bootstrap": 3524,
     "n_bootstrap": 4000,
     "bootstrap_ci": [
-      9.616407867494825,
-      84.23999999999994
+      9.828571428571427,
+      null
     ],
-    "status": "ok",
+    "bootstrap_ci_upper_unbounded": true,
+    "status": "upper limit unbounded: 476 of 4000 resamples (11.9%) gave an infinite odds ratio, which is more than the 2.5% the upper tail allows",
     "definition": "named in a result-stating sentence of the abstract",
     "n_rows_prominent_in_corpus": 61
   },
