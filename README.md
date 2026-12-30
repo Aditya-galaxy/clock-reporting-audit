@@ -19,16 +19,29 @@ Read these before the results.
   started the same day, but this repository went on GitHub on 2 December, with the results. The
   order rests on the commit history, not on a registry or a public timestamp.
 
-- **Coding is by one person.** A random 20% was double-coded with kappa 1.00 for both prominence
-  and the result-sentence flag, which is what the protocol specified. But the same person
-  wrote the matcher and the hand codes, so that figure is regex-against-reader, not inter-rater
-  reliability. An independent coder would be worth more than it.
+- **Coding is by one person, and the reliability check is weaker than a kappa of 1.00 suggests.**
+  30 of the 136 unique study-by-clock pairs (22%, described earlier as a random 20%) were
+  double-coded, giving kappa 1.00 for prominence. Three things qualify that. The same person wrote
+  the matcher and the hand codes, so it is regex-against-reader rather than inter-rater
+  reliability. The protocol asked for kappa on `prominence` and `significant`; `significant` comes
+  from the source review's tables rather than from any reading here, so that half of the
+  requirement cannot be discharged by this design at all, and the second figure reported was for
+  the result-sentence flag instead. And in those 30 rows the result-sentence flag is perfectly
+  collinear with prominence (13 abstract and true, 17 pending and false, no exceptions), while the
+  full corpus holds 9 rows named in an abstract without a result-stating sentence and 4 title rows,
+  none of them sampled. So the second kappa contains no case that could discriminate the variable,
+  and sensitivity definition B rests on a flag validated by nothing. An independent coder, and a
+  sample stratified to include those 13 rows, would both be worth more.
 - **The prominence coding is mechanical, and that is the point.** Every code is re-derivable from
   PubMed by `reproduce.sh`. Disagree with a call and you can find it, change the rule and re-run
   the whole analysis. That is offered in place of trust.
-- **The second corpus is a lower bound, not a replication.** TranslAGE's denominator counts clocks
-  it could compute from the data, most of which the original authors never ran, and a paper cannot
-  selectively report a clock it never computed. Its weaker estimate is expected, not contradictory.
+- **The second corpus is a lower bound, not a replication, and mostly not a second sample.** Two
+  separate reasons. First, TranslAGE's denominator counts clocks it could compute from the data,
+  most of which the original authors never ran, and a paper cannot selectively report a clock it
+  never computed, so its weaker estimate is expected rather than contradictory. Second, and more
+  decisive, only five of its 20 publications carry within-publication information and **four of
+  those five are already in corpus 1**; the single new informative paper points the other way. It
+  is a measurement check on the original sample, not confirmation from a new one.
 - **Emphasis is not intent.** Reporting the clock that moved is ordinary scientific communication.
   Nothing here is a claim about any author's conduct, and the finding is about what the literature
   looks like in aggregate.

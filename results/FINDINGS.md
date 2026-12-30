@@ -44,7 +44,12 @@ significant and a null clock carry information.
 - **z = 4.78**; every arm is small enough to enumerate, so the permutation p is computed
   **exactly** rather than sampled: **p = 1.5e-6** (a 200,000-shuffle sample gave 1e-5, which is
   that sample's floor)
-- Mantel-Haenszel OR **27.4**, bootstrap 95% CI **[8.4, 77.2]**
+- Mantel-Haenszel OR **27.4**, bootstrap 95% CI **[8.6, infinity)**. The upper limit is genuinely
+  unbounded: **476 of 4,000 arm resamples (11.9%) give an infinite odds ratio**, and once more than
+  2.5% of draws are infinite the 97.5th percentile is itself infinite. An earlier version reported
+  [8.4, 77.2] by taking percentiles over the 3,524 finite resamples only, which put the stated
+  upper limit at roughly the 86th percentile of the real distribution rather than the 97.5th. The
+  lower limit, which is what the claim rests on, is barely affected.
 - in **10 of 17** of those arms, every clock named in the abstract was a significant one
 - in **3 of 17**, every clock named was a null one
 
@@ -52,7 +57,7 @@ The selection is inside papers. The benign explanation does not account for it.
 
 Under the stricter definition, counting only clocks named in a sentence that states a result
 rather than in a methods list, the effect is slightly stronger (z = 5.20, MH OR 30.8
-[9.6, 84.2]). Restricted to titles only it is directionally the same (z = 2.20) but the estimate
+[9.8, infinity), unbounded above for the same reason). Restricted to titles only it is directionally the same (z = 2.20) but the estimate
 is infinite and the interval is withheld: only four rows reach a title, and no arm has a
 prominent null clock, so there is nothing to estimate against.
 
@@ -92,7 +97,7 @@ different measurements and stay distinct.
 Two of the three corrected rows are significant, so the error ran against this audit's own
 hypothesis and the published figure was conservative.
 
-## 5. A second corpus, with the outcome measured independently of the paper
+## 5. A second corpus, with the outcome measured independently of the paper, but largely the same papers
 
 The limitation stated in section 4, that `significant` is someone else's reading of the papers
 being audited, is answered by a second source rather than argued away.
@@ -112,7 +117,15 @@ what any paper said. That gives the classical outcome-reporting-bias design of C
 816 rows over 51 arms. 20 arms are private datasets with no publication and cannot be coded for
 prominence; 20 publications remain, 7 of them already in corpus 1 and 13 new.
 
-**The direction replicates, and much more weakly.**
+**The direction points the same way and is much weaker, but this is not a replication.** Of the 20
+publications, only **five carry within-publication information**, and **four of those five are
+already in corpus 1** (PMIDs 36052758, 37675817, 37743489, 41173838). The one genuinely new
+informative publication, PMID 39069614, has one significant-and-prominent clock against **two
+null-and-prominent** ones, so on its own it points the other way. The 7-of-20 overlap stated above
+is the figure for the corpus; the figure for the evidence this section rests on is **4 of 5**. So
+what follows is a measurement sensitivity analysis, re-scoring four of the primary corpus's own
+papers against an independent significance source, plus one new paper that disagrees. It is not
+independent confirmation and should not be read as any.
 
 |  | reached abstract | did not |
 |---|---|---|
@@ -151,8 +164,10 @@ the "floor" caveat in section 3 does not apply to it.
   1.00 for both prominence and the result-sentence flag. But the matcher and the hand codes are
   by the same person, so that is regex-versus-reader, not inter-rater reliability. The
   protocol's two-coder requirement is not discharged.
-- **One source review.** TranslAGE (Sehgal et al., Nat Med 2026) lists 51 studies and has not
-  been merged. A second corpus could move the estimate.
+- **One source review, in effect.** TranslAGE (Sehgal et al., Nat Med 2026) is now coded as
+  corpus 2 (section 5), but it contributes only one informative publication that corpus 1 does not
+  already contain, so the primary estimate still rests on a single curated list. A genuinely
+  separate corpus could move it.
 - **Shared participants.** Ying et al. (2024) re-analysed Clement et al. (2022)'s cord-plasma
   dataset; the review tabulates both, so 18 participants appear under two study references
   (8 rows). Flagged as `dataset_shared`, not dropped.

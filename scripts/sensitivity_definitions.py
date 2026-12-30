@@ -51,17 +51,26 @@ def run(df, prominent, n_boot, seed):
         pick = rng.choice(arms, size=len(arms), replace=True)
         s = pd.concat([sub[sub.arm_key == a].assign(arm_key=f"{a}#{i}")
                        for i, a in enumerate(pick)])
-        v = conditional_or(s)
-        if np.isfinite(v):
-            boot.append(v)
-    out["n_finite_bootstrap"] = len(boot)
+        boot.append(conditional_or(s))          # keep non-finite draws; they carry information
+    boot = np.sort(np.asarray(boot, dtype=float))   # +inf sorts to the top
+    n_fin = int(np.isfinite(boot).sum())
+    out["n_finite_bootstrap"] = n_fin
     out["n_bootstrap"] = n_boot
-    if len(boot) >= MIN_FINITE:
-        lo, hi = np.percentile(boot, [2.5, 97.5])
-        out["bootstrap_ci"] = [float(lo), float(hi)]
+    if n_fin >= MIN_FINITE:
+        # Percentiles over the WHOLE distribution. Taking them over the finite subset instead
+        # understates the upper limit: when more than 2.5% of resamples are infinite, the true
+        # 97.5th percentile is itself infinite, however many finite draws remain.
+        lo = boot[int(np.floor(0.025 * (n_boot - 1)))]
+        hi = boot[int(np.ceil(0.975 * (n_boot - 1)))]
+        out["bootstrap_ci"] = [float(lo), float(hi) if np.isfinite(hi) else None]
+        out["bootstrap_ci_upper_unbounded"] = not np.isfinite(hi)
+        if not np.isfinite(hi):
+            out["status"] = (f"upper limit unbounded: {n_boot - n_fin} of {n_boot} resamples "
+                             f"({100 * (n_boot - n_fin) / n_boot:.1f}%) gave an infinite odds "
+                             "ratio, which is more than the 2.5% the upper tail allows")
     else:
         out["bootstrap_ci"] = None
-        out["status"] = (f"interval withheld: only {len(boot)} of {n_boot} resamples gave a "
+        out["status"] = (f"interval withheld: only {n_fin} of {n_boot} resamples gave a "
                          "finite estimate")
     out.setdefault("status", "ok")
     return out, sub
@@ -94,8 +103,13 @@ def main():
         if res["status"].startswith("undefined"):
             print(f"  {res['status']}")
         else:
-            ci = (f"[{res['bootstrap_ci'][0]:.1f}, {res['bootstrap_ci'][1]:.1f}]"
-                  if res["bootstrap_ci"] else "withheld")
+            if not res["bootstrap_ci"]:
+                ci = "withheld"
+            elif res["bootstrap_ci"][1] is None:
+                ci = f"[{res['bootstrap_ci'][0]:.1f}, inf)"
+            else:
+                ci = f"[{res['bootstrap_ci'][0]:.1f}, {res['bootstrap_ci'][1]:.1f}]"
+
             print(f"  discordant arms {res['n_discordant_arms']}, rows {res['n_rows']}")
             print(f"  observed {res['observed']:.0f} vs expected {res['expected']:.1f}  "
                   f"(z = {res['z']:.2f})")
